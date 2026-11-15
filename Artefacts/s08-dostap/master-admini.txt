@@ -1,0 +1,8 @@
+[ {
+  "username" : "denis.dimitrov",
+  "enabled" : true
+} ][ {
+  "name" : "admin"
+}, {
+  "name" : "default-roles-master"
+} ]
