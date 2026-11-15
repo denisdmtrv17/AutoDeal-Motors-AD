@@ -1,0 +1,10 @@
+{
+  "bruteForceProtected" : true,
+  "maxFailureWaitSeconds" : 900,
+  "waitIncrementSeconds" : 900,
+  "maxDeltaTimeSeconds" : 600,
+  "failureFactor" : 5,
+  "passwordPolicy" : "passwordHistory(5) and notUsername(undefined) and length(15)",
+  "eventsEnabled" : true,
+  "eventsExpiration" : 15552000
+}

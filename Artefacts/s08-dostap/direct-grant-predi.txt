@@ -1,0 +1,8 @@
+ИЗДАДЕН ТОКЕН (първите 40 знака): eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwi...
+  iss                  http://127.0.0.1:8080/realms/autodeal
+  azp                  h08-test
+  preferred_username   stefan.kolev.admin
+  realm_access         {'roles': ['offline_access', 'admin', 'default-roles-autodeal', 'uma_authorization']}
+  iat                  1794668470
+  exp                  1794668770
+  валиден (секунди)     300
