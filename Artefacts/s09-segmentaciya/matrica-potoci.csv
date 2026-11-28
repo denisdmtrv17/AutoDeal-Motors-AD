@@ -1,0 +1,14 @@
+ID;Изискване;Източник (сегмент, адрес);Цел (сегмент, адрес);Порт/протокол;Решение;Верига;R-ID;Проба
+# AutoDeal Motors AD. Една линия на поток. Първо матрицата, после правилото в moi.nft (comment "изискване N").
+P01;1;ruse 10.81.0.0/24, pleven 10.82.0.0/24;hq 10.80.0.10 (DMS);8080/tcp;разреши;forward;R-07, R-02;proba ruse 10.80.0.10 8080; proba pleven 10.80.0.10 8080
+P02;1;hq 10.80.0.0/24;hq 10.80.0.10 (DMS);8080/tcp;вътре в сегмента: не минава през gw;-;R-02;-
+P03;1;ruse, pleven;dmz 10.80.50.50 (уеб);80, 443/tcp;забрани (по подразбиране) и логвай;forward;R-07;proba ruse 10.80.50.50 80
+P04;2;hq 10.80.0.0/24;hq 10.80.0.10 (Finance);7443/tcp;вътре в сегмента: не минава през gw (ограничение, виж test-matrica.md раздел 5);-;R-03, R-05;proba hq 10.80.0.10 7443
+P05;2, 5;ruse, pleven, dmz;hq 10.80.0.10 (Finance);7443/tcp;забрани и логвай [AUTODEAL-FIN-DROP];forward;R-03, R-07;proba ruse 10.80.0.10 7443; proba dmz 10.80.0.10 7443
+P06;3;inet (интернет);203.0.113.1 -> DNAT 10.80.50.50 (уеб);80, 443/tcp;DNAT и разреши само след DNAT;prerouting + forward;R-01;proba inet 203.0.113.1 443
+P07;3;inet (интернет);gw 203.0.113.1, други портове;всички;забрани и логвай [AUTODEAL-IN-DROP];input;R-01, R-06;proba inet 203.0.113.1 8080
+P08;4;dmz 10.80.50.0/24;hq, ruse, pleven;всички;забрани и логвай [AUTODEAL-DMZ-DROP];forward;R-01, R-07;proba dmz 10.80.0.10 8080
+P09;4;hq 10.80.0.0/24;dmz 10.80.50.50 (уеб);80, 443/tcp;разреши (HQ започва; DMZ само отговаря - stateful);forward;R-01;proba hq 10.80.50.50 443
+P10;-;ruse <-> pleven и всичко останало;всичко;всички;забрани (policy drop) и логвай [AUTODEAL-DROP];forward;R-07;dosag ruse; dosag dmz
+P11;-;MGMT (enp0s3);gw;22/tcp;разреши;input;-;ssh до gw след probvai
+P12;извън сценария;srv 192.168.80.0/24 (LAN1 от Час 1, Keycloak);интернет (enp0s3);всички;разреши и masquerade (apt за srv);forward + postrouting;-;ssh до srv, ping -c2 1.1.1.1

@@ -1,0 +1,64 @@
+#!/usr/sbin/nft -f
+# МИС, Час 9. Защитна стена на gw за AUTODEAL
+# Изградено от скелета на postroi-segmenti.sh skelet. Всяко правило идва от ред в matrica-potoci.csv (P01-P12).
+# Ред на работа: матрица на потоците -> правило с коментар "изискване N" -> proba разрешено и забранено -> zhurnal.
+# Прилагане: sudo postroi-segmenti.sh probvai moi.nft   (връща старото след 60 s без потвърждение)
+
+flush ruleset
+
+define MGMT = "enp0s3"      # интерфейсът, през който управляваш gw (ssh от лаптопа)
+define LAN1 = "enp0s8"      # лабораторната мрежа от Час 1 (srv 192.168.80.50, Keycloak), извън сценария
+define IF_HQ         = "v-hq"
+define IF_DMZ        = "v-dmz"
+define IF_RUSE       = "v-ruse"
+define IF_PLEVEN     = "v-pleven"
+define IF_INET       = "v-inet"
+define NET_HQ        = 10.80.0.0/24
+define NET_DMZ       = 10.80.50.0/24
+define NET_RUSE      = 10.81.0.0/24
+define NET_PLEVEN    = 10.82.0.0/24
+define NET_INET      = 203.0.113.0/24
+define NET_LAN1      = 192.168.80.0/24
+
+table inet firma {
+    chain input {
+        # трафик КЪМ самия gw
+        type filter hook input priority filter; policy drop;
+        ct state established,related accept
+        ct state invalid drop
+        iifname "lo" accept
+        iifname $MGMT tcp dport 22 accept comment "P11: управление на gw"
+        # P07 (изискване 3): от интернет към gw е публикувано само 80/443 чрез DNAT; всичко друго пада тук
+        counter log prefix "[AUTODEAL-IN-DROP] "
+    }
+
+    chain forward {
+        # трафик ПРЕЗ gw, между сегментите: тук е сегментацията
+        type filter hook forward priority filter; policy drop;
+        ct state established,related accept
+        ct state invalid drop
+        iifname { $IF_RUSE, $IF_PLEVEN } ip daddr 10.80.0.10 tcp dport 8080 accept comment "P01, изискване 1: шоурумите към DMS"
+        iifname $IF_INET ip daddr 10.80.50.50 tcp dport { 80, 443 } ct status dnat accept comment "P06, изискване 3: интернет към уеб сървъра, само след DNAT"
+        iifname $IF_HQ ip saddr $NET_HQ ip daddr 10.80.50.50 tcp dport { 80, 443 } accept comment "P09, изискване 4: HQ започва към DMZ, DMZ само отговаря"
+        iifname $LAN1 oifname $MGMT ip saddr $NET_LAN1 accept comment "P12, извън сценария: srv (LAN1 от Час 1) към интернет"
+        ip daddr 10.80.0.10 tcp dport 7443 counter log prefix "[AUTODEAL-FIN-DROP] " drop comment "P05, изискване 2 и 5: Finance само от HQ"
+        iifname $IF_DMZ oifname { $IF_HQ, $IF_RUSE, $IF_PLEVEN } counter log prefix "[AUTODEAL-DMZ-DROP] " drop comment "P08, изискване 4: DMZ не започва връзки навътре"
+        # P10: всичко останало (шоурум към шоурум, шоурум към DMZ и т.н.) пада от политиката
+        counter log prefix "[AUTODEAL-DROP] "
+    }
+
+    chain output {
+        type filter hook output priority filter; policy accept;
+    }
+}
+
+table ip nat {
+    chain prerouting {
+        type nat hook prerouting priority dstnat; policy accept;
+        iifname $IF_INET ip daddr 203.0.113.1 tcp dport { 80, 443 } dnat to 10.80.50.50 comment "P06, изискване 3: публикуване на уеб сайта"
+    }
+    chain postrouting {
+        type nat hook postrouting priority srcnat; policy accept;
+        oifname $MGMT ip saddr $NET_LAN1 masquerade comment "P12, извън сценария: интернет за srv"
+    }
+}
