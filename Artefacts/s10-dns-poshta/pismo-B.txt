@@ -1,0 +1,30 @@
+Delivered-To: <моят адрес>
+Received: by 2002:a05:7000:101b:b0:8dd:8fc5:93ea with SMTP id k27csp5978513mae; Wed, 18 Nov 2026 05:18:16 -0800 (PST)
+X-Received: by 2002:a05:6214:21e4:b0:921:1b08:82a1 with SMTP id 6a1803df08f44-9211b088326mr18159626d6.28.1795007896579; Wed, 18 Nov 2026 05:18:16 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1795007896; cv=none; d=google.com; s=arc-20260327; b=ogQkREpXsixa+h14yuUGPlvzNTqsN5w2ry8pGswOL+VXt0WCwQfnolZQbjoDB4SuIU 1aSjiDWO5uyvQ4x572kNcYTQ3SASIbDo3f3UVlkUufLBz6Omot2SodnSERmv+W2WqDEc Zo6t/2zS1bbOOEOVV9GSyMlGKQFEeTMAvnSRIEy1a5ovGgAgt3/e/WgVlASSnv+Ozq1o CvotKI3XLkHbdKVtQbS5FEbbFAo2Vn9BH6zj28MX1ab/xscKKoPzazXR+IlHM79pHGPn nFtp4Oy6x7iFar4mRgULK7ADXhD8V1KKcbDFYZb27dl/uIEHGpn7KGErc9y9QpNAviVJ VtwQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=feedback-id:list-id:list-unsubscribe-post:precedence:form-sub :mime-version:subject:message-id:to:reply-to:from:date :list-unsubscribe:dkim-signature:dkim-signature; bh=Aj+YpKSHNyhVFJFkfDr6rzN2OQXNbadOVuIQD6KJ7Q8=; fh=8N6HiyDbhNlxjcAQ/8tJLxabqGhNx4mlxhx4WxWUVFY=; b=X30vH5Eykmqjq9hcQJ+2VSQ6wl3emi8eD4d87iqZ7Pkpe4L+/YAuBGPfTmW9TzmQ6u YdHRDcslbyo/N/NWR9LVFXuwtlTCg0DYz/EVxhZlc3RX096epNEG0ncUMnDrYbt7/ACy xEDtcVEP4yPpVpS+u5c7HH6k6dGkn1IyRagzOheVzolAYC6tyfJlUM6AETe1hb9bmNR6 EGMaoYJrxm/U/kRrHRPqN1CjSVPCy1MV67j6flYsjmIa4SFDzpkmc3nOqqwOHQK0kfFY dQnO9LlI9P+xZ7BiiYdDxLYW0pbOLH8yRctQotgO3nxRl6CXDymHiPSfYu9ei2ZWy4ue NBHw==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@45617798m.ema-eda.com header.s=hs1 header.b=SQHGJus5; dkim=pass header.i=@ultralibrarian.com header.s=hs2-45617798 header.b=puvtZJiy; spf=pass (google.com: domain of <моят адрес, кодиран>@45617798m.ema-eda.com designates 108.179.149.65 as permitted sender) smtp.mailfrom="<моят адрес, кодиран>@45617798m.ema-eda.com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=ultralibrarian.com
+Return-Path: <<моят адрес, кодиран>@45617798m.ema-eda.com>
+Received: from 4f2oq7.45617798m.ema-eda.com (4f2oq7.45617798m.ema-eda.com. [108.179.149.65]) by mx.google.com with ESMTPS id 6a1803df08f44-92114ec05c2si22904946d6.412.2026.11.18.05.18.16 for <<моят адрес>> (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128); Wed, 18 Nov 2026 05:18:16 -0800 (PST)
+Received-SPF: pass (google.com: domain of <моят адрес, кодиран>@45617798m.ema-eda.com designates 108.179.149.65 as permitted sender) client-ip=108.179.149.65;
+Authentication-Results: mx.google.com; dkim=pass header.i=@45617798m.ema-eda.com header.s=hs1 header.b=SQHGJus5; dkim=pass header.i=@ultralibrarian.com header.s=hs2-45617798 header.b=puvtZJiy; spf=pass (google.com: domain of <моят адрес, кодиран>@45617798m.ema-eda.com designates 108.179.149.65 as permitted sender) smtp.mailfrom="<моят адрес, кодиран>@45617798m.ema-eda.com"; dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=ultralibrarian.com
+Received: by 172.16.110.118 with SMTP id a0ikg3d8tblg60eckzvvmh72pk4eend3jr7bssbqvd; Wed, 18 Nov 2026 13:18:16 GMT
+DKIM-Signature: v=1; s=hs1; d=45617798m.ema-eda.com; i=@45617798m.ema-eda.com; h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:list-id:form-sub:feedback-id:list-unsubscribe-post; a=rsa-sha256; c=relaxed/relaxed; bh=Aj+YpKSHNyhVFJFkfDr6rzN2OQXNbadOVuIQD6KJ7Q8=; b=SQHGJus5PhyY7w7HgoOPT7IDBueKykXOKlFRfDBrPiPiXYG7s24lJ+cImnP/IE 8z6FmScT0Lqq2k+Qms/RONiBFRBBu4/KClwKB0hpng3RhjlI4aE6dwwTlEhVpid YURMsjBL+Dz9PZorPM842/0nc+1vg34N8MVN2x2a5Len3O9grov3rvxYbtuZ0VN VSzS2tT1QOHCi2nMw3taX6le85tPpG9WsJ9OwM49iep6u174AHeMzvnWF7ZlUVr jJBSrd6uiETF288OP+LP0tnU3fjjMR94HfnDJJ8wHnusYcB6xINOlqR/1j7I+CY YoPlFzOn7Wn2mFTcbY/2HtBz3pHg==; q=dns/txt; t=1795007013; x=1795269813;
+DKIM-Signature: v=1; s=hs2-45617798; d=ultralibrarian.com; i=@ultralibrarian.com; h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:list-id:form-sub:feedback-id:list-unsubscribe-post; a=rsa-sha256; c=relaxed/relaxed; bh=Aj+YpKSHNyhVFJFkfDr6rzN2OQXNbadOVuIQD6KJ7Q8=; b=puvtZJiy6aMdEXOM8l9XpzRT2GRp2ckrh6N3vLqq+Fa9RgQUO/pyhX4D/y+EWy 1LLy6MEJ76n9pVdIT2hy7si67Q4AjBQjY6KrwedCs8HYml6tPXsR6gg+wKKVdKu PATKK3sQsQLRg7ZxZE4iQK2LUgCrI+pq2duL+MZ6i/UBMNJuPlb6WHFc7n3sA2B yhZb5RyTiJDKcuHP9N7dnu1O04B4w0MdkmfpWnUG8RakSQjtEthdmhi5lWwYQEZ ETvQhDVaZMy6+X/xAytrd7OVBDQ2skQLCMLNVt5u5a0el9FniGGzm02RXzSWnI/ BYO7+lsOPXd3+f6fsXHYdulgEJkw==; q=dns/txt; t=1795007013; x=1795269813;
+Return-Path: <<моят адрес, кодиран>@45617798m.ema-eda.com>
+X-HS-Cid: 1axf1up4jbp7hqh9d91o030jshv6t0mmpdhorj
+List-Unsubscribe: <mailto:<премахнато>@45617798m.ema-eda.com?subject=unsubscribe>, <https://page.ema-eda.com/hs/subscription-preferences/v2/unsubscribe-all?data=<премахнато>>
+Date: Wed, 18 Nov 2026 08:18:16 -0500
+From: Ultra Librarian <ultra@ultralibrarian.com>
+Reply-To: noreply@ultralibrarian.com
+To: <моят адрес>
+Message-ID: <1795006986043.3e0a74b7-8138-43a4-b5df-b8c2e25f5c45@45617798m.ema-eda.com>
+Subject: Step Into the World of Physical AI
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_79742_276035259.1795007013733"
+Form-Sub: v=1; ip=none
+Precedence: bulk
+X-Report-Abuse-To: abuse@hubspot.com (see https://policy.hubspot.com/abuse-complaints)
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Id: "Marketing Information UL" <sub313807428.45617798.list-id.hubspot.com>
+Feedback-ID: ae1f07c:aihp408q:aidf:HubSpot

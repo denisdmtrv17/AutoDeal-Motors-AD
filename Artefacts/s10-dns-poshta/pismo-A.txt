@@ -1,0 +1,28 @@
+Delivered-To: <моят адрес>
+Received: by 2002:a05:7000:9da7:b0:8dd:8fc5:93ea with SMTP id dz39csp3668317mab; Mon, 14 Dec 2026 03:13:40 -0800 (PST)
+X-Received: by 2002:a05:690e:1c1b:b0:67c:ffe:aa06 with SMTP id 956f58d0204a3-6806454e6b1mr2805516d50.55.1797246820511; Mon, 14 Dec 2026 03:13:40 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797246820; cv=none; d=google.com; s=arc-20260327; b=EEiuZUXPizFQ7q4MLmuoQhSymBIp2X41umvsA1FQxQPIB1p74cfF3y93UUxdZKqtTM cW3+WAqK9L7OJiuekCugxSWoJF9QLcDUjfWCIt+735A+nfIpVC3sQnuZP4w8YUGJJOgY m1fT478ENyg9aKk6kjGS3wIBaOc2wsOfny4hIaIbWJnr79jRypbUm9VGcshrC3K835lV T+iIl3eV5BPEKD8L6nARpHE/sAqdxVSsEwMnGnNeTuW7RKj/6nZcFCQlNhR3qfnCLLPx q5hCoi4cYQjs/0LzxECSE7ChTn9lFb66KWwqPMBvFkejSORVJNzs+kAGcJwIctR57ygk SYsQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327; h=to:from:subject:message-id:gmsai:feedback-id:reply-to:date :mime-version:dkim-signature; bh=8KLmR73uDERDCYXZCn2dlYu8wJS43yXHl73OwGU1QhE=; fh=8N6HiyDbhNlxjcAQ/8tJLxabqGhNx4mlxhx4WxWUVFY=; b=FaC4GXKMFE5rDm1Hhh9TPqwIH4i6jC8fLPUtuzt5+rtWK1rl1wPlxQM+t8dJHEi5Gs iEuPW7kF3ZZ1F27fRcDR82X42m7ggvQUaaUFD/EUWO3rpmWzlpuAw9ILL3APVGVP9etO CMDmwzHguRZ+h62kAmWDAtBcKQwUTtglvKLopl7KPAYL7bk9zWsnMtFQReMkgrMsvqd6 aBLAMIIcH7MEzBz/clFv17Qz0oo9TqMFOrA0t8HzWND1tzilFU8lq0ZVcbUgLWiN7qM6 GiYgwhE6024c0J4SO9uGMv3e8lKmAKVnTM6iKblt2MdPMnR8wt5xvdmaOSpPvS7iqTBV VRAg==; dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; dkim=pass header.i=@google.com header.s=20260707 header.b=KMF1EwEA; spf=pass (google.com: domain of <моят адрес, кодиран>@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) <моят адрес, кодиран>@scoutcamp.bounces.google.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com; dara=pass header.i=@gmail.com
+Return-Path: <<моят адрес, кодиран>@scoutcamp.bounces.google.com>
+Received: from mail-sor-f69.google.com (mail-sor-f69.google.com. [209.85.220.69]) by mx.google.com with SMTPS id 956f58d0204a3-680729a51fesor5722870d50.5.2026.12.14.03.13.40 for <<моят адрес>> (Google Transport Security); Mon, 14 Dec 2026 03:13:40 -0800 (PST)
+Received-SPF: pass (google.com: domain of <моят адрес, кодиран>@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) client-ip=209.85.220.69;
+Authentication-Results: mx.google.com; dkim=pass header.i=@google.com header.s=20260707 header.b=KMF1EwEA; spf=pass (google.com: domain of <моят адрес, кодиран>@scoutcamp.bounces.google.com designates 209.85.220.69 as permitted sender) <моят адрес, кодиран>@scoutcamp.bounces.google.com; dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=google.com; dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=20260707; t=1797246820; x=1797851620; dara=google.com; h=content-type:to:from:subject:message-id:gmsai:feedback-id:reply-to :date:mime-version:from:to:cc:subject:date:message-id:reply-to :content-type; bh=8KLmR73uDERDCYXZCn2dlYu8wJS43yXHl73OwGU1QhE=; b=KMF1EwEA7MgOzQL/2dvstLH5uY4hgEw8oi+iN3Pqo2QsCHXlb2vo+aQTsgyXNRuwDH AqByi5eJrvzhlEjrHib+gcj8F9f7Qn+h09A++ISrGW7wSrBqGKTyAClPtmmcU8flucLJ rxBgu6SuRqX76zvqdB/83FWkfRp/PKjKbQfdB0keTxzKrxwM7kPpmbXlvg8luvOaOwnP OcnfiS0tz9KtXSSX4GR2orIdJkCvhQu0G9Y3w/67uxKimak20Uuxt6tyKqVlSk+5DWwc GjwgcuAtk5z3m8qjuTHyyPAbWs76QpSeZKSL3O2gKi7mYCnFtEFIwn+3v3zlvPVqTLw8 bdLQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=1e100.net; s=20260707; t=1797246820; x=1797851620; h=content-type:to:from:subject:message-id:gmsai:feedback-id:reply-to :date:mime-version:x-gm-message-state:from:to:cc:subject:date :message-id:reply-to:content-type; bh=8KLmR73uDERDCYXZCn2dlYu8wJS43yXHl73OwGU1QhE=; b=MbA2/cAx2jTc2haWAmUyAwD+9KXsQ619YxHGUChxdvoNjvitf/Jqca57iADv8k0Skj 0KwaSfokHjs2bnm1SFNAeLV/3GB6ndnw5jqXE6TYuDvW1gi24O40gJPNyesiH67uan3A CLjx5iJGGZNHVlmyKgsvMvACcWsBrLKEI1zGD0jRroBVdehcXnmV4iNPhw/DQOpR5w0l EN/Cyo907TxBegcbaMDVh92Qz+g6tcezlMaV8/odZFwLFjAg5ijP80xBTOUDjjD/93+s vp0BP5laBVChNnRxPkxdbunjLUfLDkyuzHMy3BWMl6DPLsOs+gACq6878/gkhf36+fyw zQSw==
+X-Gm-Message-State: AB4q+uECTGQcWT6BFN4l2U9r9KLa/eqnzvepUcYhaybjJ3pUTt/AZeif fXkq6Lxv8U3iEpQJKuqbYvJ1cvMmOnp+AlGYnKLO+1tWp4/XnLeZxLPPlnS2
+MIME-Version: 1.0
+X-Received: by 2002:a05:690e:418c:b0:67d:b197:82eb with SMTP id 956f58d0204a3-680645972e9mr2351753d50.70.1797246820305; Mon, 14 Dec 2026 03:13:40 -0800 (PST)
+Date: Mon, 14 Dec 2026 03:13:40 -0800
+Reply-To: Google Play <googleplay-noreply@google.com>
+X-Google-Id: 4513553
+Feedback-ID: P-21-0:C20421356:M111405380-en:gamma
+gmsai: true
+X-Google-Notification-Metadata: CgISAA
+X-Notifications: a761bbb3e4410000
+X-Notifications-Bounce-Info: AS2u1iYrSCunLB1D5ddBYsNKaxSqZNVVB_ApioatgWYTzr5T5nb9a32KRQc50oon_AD_6bwA4IqQoEO4c-bpN04k6Tgif7lcPtcycD0v2x9he43qjXNJwV09KVy25SOYsBXZxXpm5acZZ7yXFxfH6ceTAX1L4M_w_GEB5JOHNten0vrQVQ-sPPOGSzRQ6jJFIItJp5R7-6uVLKwAXKVJw6MZXflRNlIjYLpR9r4NV27rDbqxVTnB8gMzQAjD-UKVXPPsF-EH9nWI5a1KIzVXubN3cqjLax3HZ1z5NqiXgTc1so__O7Viuvrk5uokDmAZ4PaBaXsOnBNaeBq4PNTsLgv0x7Q9Edaji2PrFmTzkFnViYGhu_CAUu8Py1QNXAaBiqnc0tXFiwygovhEBefbswCs32egMVk4-23wcuzC5hgkWisM_EcjV4GQGprWUOCEtv4ee1r8su3qaATMfjOn2UVvlg-kktkom2_Mc26U5N2B3cmf8M9RvZfEoXcf1RrtsygVkKwzJ-8UKtAqa4sNjAwNjA0MDQxNTM1NTk2OTMzMg
+Message-ID: <f89f1a9252eac114b1ce4c739bd37a039d563787-20421356-111932044@google.com>
+Subject: Upcoming changes to Google Play purchase verification
+From: Google Play <googleplay-noreply@google.com>
+To: <моят адрес>
+Content-Type: multipart/alternative; boundary="0000000000004c4cb706629622fa"

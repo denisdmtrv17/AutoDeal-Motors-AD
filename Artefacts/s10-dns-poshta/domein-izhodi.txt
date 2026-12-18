@@ -1,0 +1,417 @@
+# domein-izhodi.txt: AutoDeal Motors AD, Урок 10
+
+# Част 1
+Командите за писмо A (google.com) и писмо B (ultralibrarian.com). Лаптоп, Windows PowerShell, системният резолвер.
+Изходът на Resolve-DnsName е показан като: име, тип, TTL, стойност.
+
+## 2026-12-18 21:16:16 +02:00  PS> Resolve-DnsName 20260707._domainkey.google.com -Type TXT
+20260707._domainkey.google.com  TXT  TTL=750  v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqUioSI6LxdmljcpYGJeHQ73WJ7VypWRqpYJqMCgWxHB0BMRxVH6FeiCg8WDIEQOSYvGj6Jtg8jhuG6usNh2UKTebAL1Cxgy7N7sgPKzn+8urbECi7dXmDdgFGTffhQqnEnNwgtekHgTDIN06pz/FFNQwDArkc5Le4J+JoU1iZbOC2jkjY7RDEKfBpcoq1uI28G9CIHm//jAxtBZPp+6nEVGTtCAxOzGZeUUigDf345CiU7tQEt7xx6peQTIJfvvqcmgVjOTR8SI7JlRRDsmprlI6CrrEw+1zNPAkWWqK/TUiPU58OMv9sQbwyXuA1DJsM6CMR1K0lRDfWdblnQ9gDwIDAQAB
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName scoutcamp.bounces.google.com -Type TXT
+scoutcamp.bounces.google.com  TXT  TTL=70124  v=spf1 redirect=_spf.google.com
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName _spf.google.com -Type TXT
+_spf.google.com  TXT  TTL=175  v=spf1 ip4:74.125.0.0/16 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName _dmarc.google.com -Type TXT
+_dmarc.google.com  TXT  TTL=300  v=DMARC1; p=reject; rua=mailto:mailauth-reports@google.com
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName hs1._domainkey.45617798m.ema-eda.com -Type TXT
+hs1._domainkey.45617798m.ema-eda.com  CNAME  TTL=3600  45617798m-ema--eda-com.hs01a.dkim.hubspotemail.net
+45617798m-ema--eda-com.hs01a.dkim.hubspotemail.net  TXT  TTL=1800  k=rsa;t=s;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwcfDacq4Uxim+KFvKfGoIpJdV452Q7z23yckSQDA3Q3zuedFu4SjIlbXIVwwYWOt+T70nliHNB25/XU17WR23c/sx87+8cEKQX7Ot0xjjhrRgWwfvx5fySGtL2BrX8K3of0gNpfkBzaLzIuJeGFABA2zHScwZsfnV7GZrNnxxqyLTZnjukjbWQRjYFVGgEgaVrzlhUZvT3g/a7WnTfoLe7f5GZbJdq1h4twnmzfB7yT2N/MaaUSG+3LEb98AiYBL0XAsNgVWBdqBWeQHl6/5ULViU6xpvxh3cNMWfHoVhKoOtf5BKI03WH3aloeMLXx4pvhTbmPyb2hLAbwcLRAt6wIDAQAB
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName hs2-45617798._domainkey.ultralibrarian.com -Type TXT
+hs2-45617798._domainkey.ultralibrarian.com  CNAME  TTL=900  ultralibrarian-com.hs16b.dkim.hubspotemail.net
+ultralibrarian-com.hs16b.dkim.hubspotemail.net  TXT  TTL=1800  k=rsa;t=s;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAu/AJgaL/c4ZoETkZQ4CdieYfyf60XFdMBTSQwZ4rppeqgz9gdZzlalTP4dQvXZW+TiUOUJaClAbpJ0ldsSo4oIvFhomeEulkNgGZKz9aVV7hGN/RPSH/XKf7z/62j8w2eNUlZxTrxnDM8LOESRlHGqQPOVlUn2/m1m6nzilWCF/zhGjoZ6HccqBrwOfRoFpLNe69CAjkW3wxiewsSvD0DICg3liqExwrfzjq+vVqsYCu4hVFmYswF6qvawZDXTrQOGQ8gWyLxek2Qcp9rGNxBeZRFpRDCnDS7s77Gp9FrKAI5BafsMPZVzrmR4e35lHInXBxRNmkG93wTcIDTFi2pwIDAQAB
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName 45617798m.ema-eda.com -Type TXT
+45617798m.ema-eda.com  TXT  TTL=3600  v=spf1 include:45617798.spf01.hubspotemail.net -all
+
+## 2026-12-18 21:16:17 +02:00  PS> Resolve-DnsName _dmarc.ultralibrarian.com -Type TXT
+_dmarc.ultralibrarian.com  TXT  TTL=900  v=DMARC1;p=none;sp=none;rua=mailto:dmarc_aggregate_analyser+0292264956c330cdb6153ca2bdab20fd@zerobounce.net;ruf=mailto:dmarc_forensics_analyser+0292264956c330cdb6153ca2bdab20fd@zerobounce.net;rf=afrf; pct=100; ri=86400; fo=1;
+
+## Част 1, точка 7: дата на регистрация (RDAP)
+
+## 2026-12-18 21:16:18 +0200  PS> curl.exe -sL https://rdap.org/domain/google.com
+(целият JSON отговор; само подреден на редове с python json.dumps, без промяна на стойностите)
+{
+ "objectClassName": "domain",
+ "handle": "2138514_DOMAIN_COM-VRSN",
+ "ldhName": "GOOGLE.COM",
+ "links": [
+  {
+   "value": "https://rdap.verisign.com/com/v1/domain/google.com",
+   "rel": "self",
+   "href": "https://rdap.verisign.com/com/v1/domain/google.com",
+   "type": "application/rdap+json"
+  },
+  {
+   "value": "https://rdap.verisign.com/com/v1/domain/google.com",
+   "rel": "related",
+   "href": "https://rdap.markmonitor.com/rdap/domain/GOOGLE.COM",
+   "type": "application/rdap+json"
+  }
+ ],
+ "status": [
+  "client delete prohibited",
+  "client transfer prohibited",
+  "client update prohibited",
+  "server delete prohibited",
+  "server transfer prohibited",
+  "server update prohibited"
+ ],
+ "entities": [
+  {
+   "objectClassName": "entity",
+   "handle": "292",
+   "roles": [
+    "registrar"
+   ],
+   "links": [
+    {
+     "href": "http://www.markmonitor.com",
+     "type": "text/html",
+     "value": "https://rdap.markmonitor.com/rdap/",
+     "rel": "about"
+    }
+   ],
+   "publicIds": [
+    {
+     "type": "IANA Registrar ID",
+     "identifier": "292"
+    }
+   ],
+   "vcardArray": [
+    "vcard",
+    [
+     [
+      "version",
+      {},
+      "text",
+      "4.0"
+     ],
+     [
+      "fn",
+      {},
+      "text",
+      "MarkMonitor Inc."
+     ]
+    ]
+   ],
+   "entities": [
+    {
+     "objectClassName": "entity",
+     "roles": [
+      "abuse"
+     ],
+     "vcardArray": [
+      "vcard",
+      [
+       [
+        "version",
+        {},
+        "text",
+        "4.0"
+       ],
+       [
+        "fn",
+        {},
+        "text",
+        ""
+       ],
+       [
+        "tel",
+        {
+         "type": "voice"
+        },
+        "uri",
+        "tel:+1.2086851750"
+       ],
+       [
+        "email",
+        {},
+        "text",
+        "abusecomplaints@markmonitor.com"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "eventAction": "registration",
+   "eventDate": "1997-09-15T04:00:00Z"
+  },
+  {
+   "eventAction": "expiration",
+   "eventDate": "2028-09-14T04:00:00Z"
+  },
+  {
+   "eventAction": "last changed",
+   "eventDate": "2019-09-09T15:39:04Z"
+  },
+  {
+   "eventAction": "last update of RDAP database",
+   "eventDate": "2026-12-18T19:16:00Z"
+  }
+ ],
+ "secureDNS": {
+  "delegationSigned": false
+ },
+ "nameservers": [
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS1.GOOGLE.COM"
+  },
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS2.GOOGLE.COM"
+  },
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS3.GOOGLE.COM"
+  },
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS4.GOOGLE.COM"
+  }
+ ],
+ "rdapConformance": [
+  "rdap_level_0",
+  "icann_rdap_technical_implementation_guide_1",
+  "icann_rdap_response_profile_1"
+ ],
+ "notices": [
+  {
+   "title": "Terms of Service",
+   "description": [
+    "Service subject to Terms of Use."
+   ],
+   "links": [
+    {
+     "href": "https://www.verisign.com/domain-names/registration-data-access-protocol/terms-service/index.xhtml",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/google.com",
+     "rel": "terms-of-service"
+    }
+   ]
+  },
+  {
+   "title": "Status Codes",
+   "description": [
+    "For more information on domain status codes, please visit https://icann.org/epp"
+   ],
+   "links": [
+    {
+     "href": "https://icann.org/epp",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/google.com",
+     "rel": "glossary"
+    }
+   ]
+  },
+  {
+   "title": "RDDS Inaccuracy Complaint Form",
+   "description": [
+    "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+   ],
+   "links": [
+    {
+     "href": "https://icann.org/wicf",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/google.com",
+     "rel": "help"
+    }
+   ]
+  }
+ ]
+}
+
+## 2026-12-18 21:16:18 +0200  PS> curl.exe -sL https://rdap.org/domain/ultralibrarian.com
+(целият JSON отговор; само подреден на редове с python json.dumps, без промяна на стойностите)
+{
+ "objectClassName": "domain",
+ "handle": "2050349734_DOMAIN_COM-VRSN",
+ "ldhName": "ULTRALIBRARIAN.COM",
+ "links": [
+  {
+   "value": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+   "rel": "self",
+   "href": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+   "type": "application/rdap+json"
+  },
+  {
+   "value": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+   "rel": "related",
+   "href": "https://rdap.networksolutions.com/rdap/domain/ULTRALIBRARIAN.COM",
+   "type": "application/rdap+json"
+  }
+ ],
+ "status": [
+  "client transfer prohibited"
+ ],
+ "entities": [
+  {
+   "objectClassName": "entity",
+   "handle": "2",
+   "roles": [
+    "registrar"
+   ],
+   "links": [
+    {
+     "href": "http://networksolutions.com",
+     "type": "text/html",
+     "value": "https://rdap.networksolutions.com/rdap/",
+     "rel": "about"
+    }
+   ],
+   "publicIds": [
+    {
+     "type": "IANA Registrar ID",
+     "identifier": "2"
+    }
+   ],
+   "vcardArray": [
+    "vcard",
+    [
+     [
+      "version",
+      {},
+      "text",
+      "4.0"
+     ],
+     [
+      "fn",
+      {},
+      "text",
+      "Network Solutions, LLC"
+     ]
+    ]
+   ],
+   "entities": [
+    {
+     "objectClassName": "entity",
+     "roles": [
+      "abuse"
+     ],
+     "vcardArray": [
+      "vcard",
+      [
+       [
+        "version",
+        {},
+        "text",
+        "4.0"
+       ],
+       [
+        "fn",
+        {},
+        "text",
+        ""
+       ],
+       [
+        "tel",
+        {
+         "type": "voice"
+        },
+        "uri",
+        "tel:+1.8777228662"
+       ],
+       [
+        "email",
+        {},
+        "text",
+        "domain.operations@web.com"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "eventAction": "registration",
+   "eventDate": "2016-08-07T19:11:34Z"
+  },
+  {
+   "eventAction": "expiration",
+   "eventDate": "2027-08-07T19:11:34Z"
+  },
+  {
+   "eventAction": "last changed",
+   "eventDate": "2026-06-08T06:32:43Z"
+  },
+  {
+   "eventAction": "last update of RDAP database",
+   "eventDate": "2026-12-18T19:16:00Z"
+  }
+ ],
+ "secureDNS": {
+  "delegationSigned": false
+ },
+ "nameservers": [
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS19.WORLDNIC.COM"
+  },
+  {
+   "objectClassName": "nameserver",
+   "ldhName": "NS20.WORLDNIC.COM"
+  }
+ ],
+ "rdapConformance": [
+  "rdap_level_0",
+  "icann_rdap_technical_implementation_guide_1",
+  "icann_rdap_response_profile_1"
+ ],
+ "notices": [
+  {
+   "title": "Terms of Service",
+   "description": [
+    "Service subject to Terms of Use."
+   ],
+   "links": [
+    {
+     "href": "https://www.verisign.com/domain-names/registration-data-access-protocol/terms-service/index.xhtml",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+     "rel": "terms-of-service"
+    }
+   ]
+  },
+  {
+   "title": "Status Codes",
+   "description": [
+    "For more information on domain status codes, please visit https://icann.org/epp"
+   ],
+   "links": [
+    {
+     "href": "https://icann.org/epp",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+     "rel": "glossary"
+    }
+   ]
+  },
+  {
+   "title": "RDDS Inaccuracy Complaint Form",
+   "description": [
+    "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+   ],
+   "links": [
+    {
+     "href": "https://icann.org/wicf",
+     "type": "text/html",
+     "value": "https://rdap.verisign.com/com/v1/domain/ultralibrarian.com",
+     "rel": "help"
+    }
+   ]
+  }
+ ]
+}
+
+# Част 2
+предстои: чака се домейн (в urok-10/vhod/ няма domein.txt и internet-nl.png).
