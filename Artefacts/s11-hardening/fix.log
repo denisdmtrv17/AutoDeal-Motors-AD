@@ -1,0 +1,1701 @@
+Remediating rule 1/426: 'xccdf_org.ssgproject.content_rule_package_prelink_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+E: Unable to locate package prelink
+Remediating rule 2/426: 'xccdf_org.ssgproject.content_rule_package_aide_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  aide-common bsd-mailx cron cron-daemon-common exim4-base exim4-config
+  exim4-daemon-light libevent-2.1-7t64 libfile-fcntllock-perl
+  libgdbm-compat4t64 libgnutls-dane0t64 libidn12 liblockfile-bin liblockfile1
+  libnsl2 libperl5.40 libunbound8 perl perl-modules-5.40
+Suggested packages:
+  figlet anacron logrotate checksecurity supercat bat exim4-doc-html
+  | exim4-doc-info eximon4 spf-tools-perl swaks gcc | c-compiler dns-root-data
+  perl-doc libterm-readline-gnu-perl | libterm-readline-perl-perl make
+  libtap-harness-archive-perl
+The following NEW packages will be installed:
+  aide aide-common bsd-mailx cron cron-daemon-common exim4-base exim4-config
+  exim4-daemon-light libevent-2.1-7t64 libfile-fcntllock-perl
+  libgdbm-compat4t64 libgnutls-dane0t64 libidn12 liblockfile-bin liblockfile1
+  libnsl2 libperl5.40 libunbound8 perl perl-modules-5.40
+0 upgraded, 20 newly installed, 0 to remove and 0 not upgraded.
+Need to get 11.6 MB of archives.
+After this operation, 60.2 MB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:12 file:/etc/apt/mirrors/debian-security.list Mirrorlist [39 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 cron-daemon-common all 3.0pl1-197 [17.8 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 cron amd64 3.0pl1-197 [87.4 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 liblockfile-bin amd64 1.17-2 [15.8 kB]
+Get:5 https://deb.debian.org/debian trixie/main amd64 perl-modules-5.40 all 5.40.1-6+deb13u1 [3014 kB]
+Get:6 https://deb.debian.org/debian trixie/main amd64 libgdbm-compat4t64 amd64 1.24-2 [50.3 kB]
+Get:7 https://deb.debian.org/debian trixie/main amd64 libperl5.40 amd64 5.40.1-6+deb13u1 [4326 kB]
+Get:8 https://deb.debian.org/debian trixie/main amd64 perl amd64 5.40.1-6+deb13u1 [268 kB]
+Get:9 https://deb.debian.org/debian trixie/main amd64 aide amd64 0.19.1-2+deb13u6 [149 kB]
+Get:10 https://deb.debian.org/debian trixie/main amd64 liblockfile1 amd64 1.17-2 [11.9 kB]
+Get:11 https://deb.debian.org/debian trixie/main amd64 aide-common all 0.19.1-2+deb13u6 [122 kB]
+Get:13 https://deb.debian.org/debian trixie/main amd64 libfile-fcntllock-perl amd64 0.22-4+b4 [34.6 kB]
+Get:14 https://deb.debian.org/debian trixie/main amd64 libevent-2.1-7t64 amd64 2.1.13-stable-1~deb13u1 [183 kB]
+Get:15 https://deb.debian.org/debian trixie/main amd64 libgnutls-dane0t64 amd64 3.8.9-3+deb13u4 [456 kB]
+Get:16 https://deb.debian.org/debian trixie/main amd64 libidn12 amd64 1.43-1 [47.7 kB]
+Get:17 https://deb.debian.org/debian trixie/main amd64 libnsl2 amd64 1.3.0-3+b3 [40.6 kB]
+Get:18 https://deb.debian.org/debian trixie/main amd64 bsd-mailx amd64 8.1.2-0.20220412cvs-1.1 [82.2 kB]
+Get:19 https://deb.debian.org/debian-security trixie-security/main amd64 exim4-config all 4.98.2-1+deb13u7 [251 kB]
+Get:20 https://deb.debian.org/debian-security trixie-security/main amd64 exim4-base amd64 4.98.2-1+deb13u7 [1144 kB]
+Get:21 https://deb.debian.org/debian-security trixie-security/main amd64 libunbound8 amd64 1.26.3-0+deb13u1 [645 kB]
+Get:22 https://deb.debian.org/debian-security trixie-security/main amd64 exim4-daemon-light amd64 4.98.2-1+deb13u7 [633 kB]
+Preconfiguring packages ...
+Fetched 11.6 MB in 31s (372 kB/s)
+Selecting previously unselected package cron-daemon-common.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 27271 files and directories currently installed.)
+Preparing to unpack .../cron-daemon-common_3.0pl1-197_all.deb ...
+Unpacking cron-daemon-common (3.0pl1-197) ...
+Setting up cron-daemon-common (3.0pl1-197) ...
+Creating group 'crontab' with GID 987.
+Selecting previously unselected package cron.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 27290 files and directories currently installed.)
+Preparing to unpack .../00-cron_3.0pl1-197_amd64.deb ...
+Unpacking cron (3.0pl1-197) ...
+Selecting previously unselected package liblockfile-bin.
+Preparing to unpack .../01-liblockfile-bin_1.17-2_amd64.deb ...
+Unpacking liblockfile-bin (1.17-2) ...
+Selecting previously unselected package perl-modules-5.40.
+Preparing to unpack .../02-perl-modules-5.40_5.40.1-6+deb13u1_all.deb ...
+Unpacking perl-modules-5.40 (5.40.1-6+deb13u1) ...
+Selecting previously unselected package libgdbm-compat4t64:amd64.
+Preparing to unpack .../03-libgdbm-compat4t64_1.24-2_amd64.deb ...
+Unpacking libgdbm-compat4t64:amd64 (1.24-2) ...
+Selecting previously unselected package libperl5.40:amd64.
+Preparing to unpack .../04-libperl5.40_5.40.1-6+deb13u1_amd64.deb ...
+Unpacking libperl5.40:amd64 (5.40.1-6+deb13u1) ...
+Selecting previously unselected package perl.
+Preparing to unpack .../05-perl_5.40.1-6+deb13u1_amd64.deb ...
+Unpacking perl (5.40.1-6+deb13u1) ...
+Selecting previously unselected package aide.
+Preparing to unpack .../06-aide_0.19.1-2+deb13u6_amd64.deb ...
+Unpacking aide (0.19.1-2+deb13u6) ...
+Selecting previously unselected package liblockfile1:amd64.
+Preparing to unpack .../07-liblockfile1_1.17-2_amd64.deb ...
+Unpacking liblockfile1:amd64 (1.17-2) ...
+Selecting previously unselected package aide-common.
+Preparing to unpack .../08-aide-common_0.19.1-2+deb13u6_all.deb ...
+Unpacking aide-common (0.19.1-2+deb13u6) ...
+Selecting previously unselected package exim4-config.
+Preparing to unpack .../09-exim4-config_4.98.2-1+deb13u7_all.deb ...
+Unpacking exim4-config (4.98.2-1+deb13u7) ...
+Selecting previously unselected package libfile-fcntllock-perl.
+Preparing to unpack .../10-libfile-fcntllock-perl_0.22-4+b4_amd64.deb ...
+Unpacking libfile-fcntllock-perl (0.22-4+b4) ...
+Selecting previously unselected package exim4-base.
+Preparing to unpack .../11-exim4-base_4.98.2-1+deb13u7_amd64.deb ...
+Unpacking exim4-base (4.98.2-1+deb13u7) ...
+Selecting previously unselected package libevent-2.1-7t64:amd64.
+Preparing to unpack .../12-libevent-2.1-7t64_2.1.13-stable-1~deb13u1_amd64.deb ...
+Unpacking libevent-2.1-7t64:amd64 (2.1.13-stable-1~deb13u1) ...
+Selecting previously unselected package libunbound8:amd64.
+Preparing to unpack .../13-libunbound8_1.26.3-0+deb13u1_amd64.deb ...
+Unpacking libunbound8:amd64 (1.26.3-0+deb13u1) ...
+Selecting previously unselected package libgnutls-dane0t64:amd64.
+Preparing to unpack .../14-libgnutls-dane0t64_3.8.9-3+deb13u4_amd64.deb ...
+Unpacking libgnutls-dane0t64:amd64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package libidn12:amd64.
+Preparing to unpack .../15-libidn12_1.43-1_amd64.deb ...
+Unpacking libidn12:amd64 (1.43-1) ...
+Selecting previously unselected package libnsl2:amd64.
+Preparing to unpack .../16-libnsl2_1.3.0-3+b3_amd64.deb ...
+Unpacking libnsl2:amd64 (1.3.0-3+b3) ...
+Selecting previously unselected package exim4-daemon-light.
+Preparing to unpack .../17-exim4-daemon-light_4.98.2-1+deb13u7_amd64.deb ...
+Unpacking exim4-daemon-light (4.98.2-1+deb13u7) ...
+Selecting previously unselected package bsd-mailx.
+Preparing to unpack .../18-bsd-mailx_8.1.2-0.20220412cvs-1.1_amd64.deb ...
+Unpacking bsd-mailx (8.1.2-0.20220412cvs-1.1) ...
+Setting up aide (0.19.1-2+deb13u6) ...
+Setting up liblockfile-bin (1.17-2) ...
+Setting up libgdbm-compat4t64:amd64 (1.24-2) ...
+Setting up cron (3.0pl1-197) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/cron.service' -> '/usr/lib/systemd/system/cron.service'.
+Setting up libevent-2.1-7t64:amd64 (2.1.13-stable-1~deb13u1) ...
+Setting up libunbound8:amd64 (1.26.3-0+deb13u1) ...
+Setting up libgnutls-dane0t64:amd64 (3.8.9-3+deb13u4) ...
+Setting up libidn12:amd64 (1.43-1) ...
+Setting up perl-modules-5.40 (5.40.1-6+deb13u1) ...
+Setting up exim4-config (4.98.2-1+deb13u7) ...
+Adding system-user for exim (v4)
+Setting up libnsl2:amd64 (1.3.0-3+b3) ...
+Setting up liblockfile1:amd64 (1.17-2) ...
+Setting up aide-common (0.19.1-2+deb13u6) ...
+Creating config file /etc/cron.daily/dailyaidecheck with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_etckeeper with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_squid with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_checksums with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_wpasupplicant with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_smokeping with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_tlp with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_etc with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_munin with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_lighttpd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_nfs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_isc-dhcp-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dev with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_privoxy with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_at with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_tmp with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apt with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_constants with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_nscd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apt-listbugs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_xinetd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_openvpn with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_bootid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_hapsd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_fwupd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_qemu-guest-agent with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_console-setup with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_days with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dehydrated with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_colord with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cryptsetup with new version
+Creating config file /etc/aide/aide.conf.d/30_aide_apache2 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_irqbalance with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_run with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd_sessions with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ksmtuned with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_portmap with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_oidentd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_amanda-client with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_munin-nodes with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_run_systemd_resolve with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_fake-hwclock with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_locales with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-journald with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_mariadb with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_munin-node with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_man with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_initramfs-tools with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dpkg with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_var with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_exim4_exiscan with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_vsftpd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ddclient with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_haveged with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_anacron with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cereal with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apache2 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_lldpd with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_bits with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_resolvconf with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apcupsd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cron with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_unbound with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cracklib-runtime with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ssh-agent with new version
+Creating config file /etc/aide/aide.conf.d/30_aide_bind9 with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_logext with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ifplugd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_e2fsprogs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_hald with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_udev with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_logcheck with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_nrpe with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-nspawn with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_tmux with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_dateformats with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd_tmpfiles with new version
+Creating config file /etc/aide/aide.conf.d/21_aide_spamassassin with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_clamav with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_php-common with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_svn-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apt-cacher-ng with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_bind9 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_exim4 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_aptitude with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_mlocate with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_hardware with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_aide with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_atop with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_chrony with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_fcron with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_trac with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_boinc-client with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_kerberos with new version
+Creating config file /etc/aide/aide.conf.d/99_aide_root with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_uuid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_run_systemd_dynamic-uid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ifupdown with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_network with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_rngd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_gnupg with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_proc_sys with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_runuser with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_valkey with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-resolved with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_icinga2 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_anubis with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ntpsec with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_php-fpm with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_syslog-ng with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_lastlog with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_postfix-cluebringer with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_logrotate with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_smartmontools with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_nslcd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_slrn with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dbus with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_run with new version
+Creating config file /etc/aide/aide.conf.d/21_aide_run_agetty with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_postfix with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ufw with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_checksecurity with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dlocate with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_spamassassin with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dcc-common with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_adjtime with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_proftpd with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_year with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_tiger with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_usersuids with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_mysql-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_netdata with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_inetd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ippl with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_util-linux with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_spampd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dokuwiki with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_snmpd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_postgresql with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_basenotations with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dovecot with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_initscripts with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_libvirt with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_uuidd-runtime with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_alsa with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_utmp with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_haproxy with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_run_systemd_netif with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_debsums with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_distribution with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_amanda-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_wtmpdb with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_pm-utils with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_rkhunter with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-cron with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_postgrey with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_rsyslog with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_rsnapshot with new version
+Creating config file /etc/aide/aide.conf.d/11_aide_dateformats_cury with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_debsecan with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_xdm with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_radvd with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_lvm_needsroot with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_debspawn with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_avahi-daemon with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_samba with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_ssh-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_greylistd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_nginx with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_schroot with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_git-annex with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_plocate with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cron-apt with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_sniproxy with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-machined with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_bandwidthd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_pcscd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_network-manager with new version
+Creating config file /etc/aide/aide.conf.d/21_aide_php-version with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apache2-fcgid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_laptop-mode-tools with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_grub-pc with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_isc-dhcp-client with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_fail2ban with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_btmp with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_x11-xkb-utils with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_tt-rss with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_acpid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_torrus with new version
+Creating config file /etc/aide/aide.conf.d/70_aide_dev with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_debconf with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_mdadm with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_hostname with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_inn2 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-timesyncd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_wtmp with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_modules with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_grub-efi with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_saslauthd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_webalizer with new version
+Creating config file /etc/aide/aide.conf.d/30_inn2_vars with new version
+Creating config file /etc/aide/aide.conf.d/20_aide_run_systemd-journald with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_amavisd-new with new version
+Creating config file /etc/aide/aide.conf.d/98_aide_vfat with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_xe-guest-utilities with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_exim4_logs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_slapd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_screen with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_console-log with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_xfsprogs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_mail with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_pam_motd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_findutils with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_clamav-freshclam with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_x11-common with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_borgbackup with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_lpd with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_sudo with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_opie-server with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_run_tmpfiles with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_cups with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_awstats with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_clamav-unofficial-sigs with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apt-show-versions with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_root-dotfiles with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_asterisk with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_libapache2-mod-fastcgi with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_systemd-networkd with new version
+Creating config file /etc/aide/aide.conf.d/11_aide_majorminor with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_needrestart with new version
+Creating config file /etc/aide/aide.conf.d/01_aide_readcache with new version
+Creating config file /etc/aide/aide.conf.d/10_aide_machineid with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_courier-authlib with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_vpnc with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_apt-listchanges with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_redis with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_lvm2 with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_selinux with new version
+Creating config file /etc/aide/aide.conf.d/31_aide_dmeventd with new version
+Creating config file /etc/aide/aide.conf with new version
+Creating config file /etc/aide/aide.settings.d/31_aide_apt_settings with new version
+Creating config file /etc/aide/aide.settings.d/31_aide_torrus_settings with new version
+Creating config file /etc/aide/aide.settings.d/31_aide_svn-server_settings with new version
+Creating config file /etc/aide/aide.settings.d/31_aide_trac_settings with new version
+Creating config file /etc/aide/aide.settings.d/10_aide_sourceslist with new version
+Creating config file /etc/default/aide with new version
+Creating group '_aide' with GID 986.
+Creating user '_aide' (Advanced Intrusion Detection Environment) with UID 986 and GID 986.
+Created symlink '/etc/systemd/system/timers.target.wants/dailyaidecheck.timer' -> '/usr/lib/systemd/system/dailyaidecheck.timer'.
+dailyaidecheck.service is a disabled or a static unit, not starting it.
+dailyaidecheck-buildcache.service is a disabled or a static unit, not starting it.
+dailyaidecheck-buildcache.service is a disabled or a static unit, not starting it.
+dailyaidecheck.service is a disabled or a static unit, not starting it.
+Setting up libperl5.40:amd64 (5.40.1-6+deb13u1) ...
+Setting up perl (5.40.1-6+deb13u1) ...
+Setting up libfile-fcntllock-perl (0.22-4+b4) ...
+Setting up exim4-base (4.98.2-1+deb13u7) ...
+exim: DB upgrade, deleting hints-db
+Created symlink '/etc/systemd/system/timers.target.wants/exim4-base.timer' -> '/usr/lib/systemd/system/exim4-base.timer'.
+exim4-base.service is a disabled or a static unit, not starting it.
+Setting up exim4-daemon-light (4.98.2-1+deb13u7) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/exim4.service' -> '/usr/lib/systemd/system/exim4.service'.
+Setting up bsd-mailx (8.1.2-0.20220412cvs-1.1) ...
+update-alternatives: using /usr/bin/bsd-mailx to provide /usr/bin/mailx (mailx) in auto mode
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u6) ...
+Remediating rule 3/426: 'xccdf_org.ssgproject.content_rule_aide_build_database'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+aide is already the newest version (0.19.1-2+deb13u6).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Running aide --init...
+Remediating rule 4/426: 'xccdf_org.ssgproject.content_rule_aide_periodic_checking_systemd_timer'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+aide is already the newest version (0.19.1-2+deb13u6).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Created symlink '/etc/systemd/system/multi-user.target.wants/aidecheck.service' -> '/etc/systemd/system/aidecheck.service'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/aidecheck.timer' -> '/etc/systemd/system/aidecheck.timer'.
+Remediating rule 5/426: 'xccdf_org.ssgproject.content_rule_partition_for_dev_shm'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_partition_for_dev_shm' IS MISSING!
+Remediating rule 6/426: 'xccdf_org.ssgproject.content_rule_partition_for_tmp'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_partition_for_tmp' IS MISSING!
+Remediating rule 7/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_disable_user_list'
+Remediation is not applicable, nothing was done
+Remediating rule 8/426: 'xccdf_org.ssgproject.content_rule_gnome_gdm_disable_xdmcp'
+Remediation is not applicable, nothing was done
+Remediating rule 9/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_disable_automount'
+Remediation is not applicable, nothing was done
+Remediating rule 10/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_disable_automount_open'
+Remediation is not applicable, nothing was done
+Remediating rule 11/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_disable_autorun'
+Remediation is not applicable, nothing was done
+Remediating rule 12/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_idle_delay'
+Remediation is not applicable, nothing was done
+Remediating rule 13/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_lock_delay'
+Remediation is not applicable, nothing was done
+Remediating rule 14/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_screensaver_lock_enabled'
+Remediation is not applicable, nothing was done
+Remediating rule 15/426: 'xccdf_org.ssgproject.content_rule_package_sudo_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+sudo is already the newest version (1.9.16p2-3+deb13u5).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 16/426: 'xccdf_org.ssgproject.content_rule_sudo_add_use_pty'
+Defaults	use_pty
+Remediating rule 17/426: 'xccdf_org.ssgproject.content_rule_sudo_custom_logfile'
+Remediating rule 18/426: 'xccdf_org.ssgproject.content_rule_sudo_remove_no_authenticate'
+Remediating rule 19/426: 'xccdf_org.ssgproject.content_rule_sudo_require_reauthentication'
+Remediating rule 20/426: 'xccdf_org.ssgproject.content_rule_banner_etc_issue_cis'
+Remediating rule 21/426: 'xccdf_org.ssgproject.content_rule_banner_etc_issue_net_cis'
+Remediating rule 22/426: 'xccdf_org.ssgproject.content_rule_banner_etc_motd_cis'
+Remediating rule 23/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_issue'
+Remediating rule 24/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_issue_net'
+Remediating rule 25/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_motd'
+Remediating rule 26/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_issue'
+Remediating rule 27/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_issue_net'
+Remediating rule 28/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_motd'
+Remediating rule 29/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_issue'
+Remediating rule 30/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_issue_net'
+Remediating rule 31/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_motd'
+Remediating rule 32/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_banner_enabled'
+Remediation is not applicable, nothing was done
+Remediating rule 33/426: 'xccdf_org.ssgproject.content_rule_dconf_gnome_login_banner_text'
+Remediation is not applicable, nothing was done
+Remediating rule 34/426: 'xccdf_org.ssgproject.content_rule_package_pam_modules_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libpam-modules is already the newest version (1.7.0-5).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 35/426: 'xccdf_org.ssgproject.content_rule_package_pam_pwquality_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  cracklib-runtime libcrack2 libpwquality-common libpwquality1 wamerican
+The following NEW packages will be installed:
+  cracklib-runtime libcrack2 libpam-pwquality libpwquality-common
+  libpwquality1 wamerican
+0 upgraded, 6 newly installed, 0 to remove and 0 not upgraded.
+Need to get 490 kB of archives.
+After this operation, 2424 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 wamerican all 2020.12.07-4 [224 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 libcrack2 amd64 2.9.6-5.2+b1 [44.4 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 cracklib-runtime amd64 2.9.6-5.2+b1 [143 kB]
+Get:5 https://deb.debian.org/debian trixie/main amd64 libpwquality-common all 1.4.5-5 [51.9 kB]
+Get:6 https://deb.debian.org/debian trixie/main amd64 libpwquality1 amd64 1.4.5-5 [13.2 kB]
+Get:7 https://deb.debian.org/debian trixie/main amd64 libpam-pwquality amd64 1.4.5-5 [13.1 kB]
+Preconfiguring packages ...
+Fetched 490 kB in 0s (2925 kB/s)
+Selecting previously unselected package wamerican.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30048 files and directories currently installed.)
+Preparing to unpack .../0-wamerican_2020.12.07-4_all.deb ...
+Unpacking wamerican (2020.12.07-4) ...
+Selecting previously unselected package libcrack2:amd64.
+Preparing to unpack .../1-libcrack2_2.9.6-5.2+b1_amd64.deb ...
+Unpacking libcrack2:amd64 (2.9.6-5.2+b1) ...
+Selecting previously unselected package cracklib-runtime.
+Preparing to unpack .../2-cracklib-runtime_2.9.6-5.2+b1_amd64.deb ...
+Unpacking cracklib-runtime (2.9.6-5.2+b1) ...
+Selecting previously unselected package libpwquality-common.
+Preparing to unpack .../3-libpwquality-common_1.4.5-5_all.deb ...
+Unpacking libpwquality-common (1.4.5-5) ...
+Selecting previously unselected package libpwquality1:amd64.
+Preparing to unpack .../4-libpwquality1_1.4.5-5_amd64.deb ...
+Unpacking libpwquality1:amd64 (1.4.5-5) ...
+Selecting previously unselected package libpam-pwquality:amd64.
+Preparing to unpack .../5-libpam-pwquality_1.4.5-5_amd64.deb ...
+Unpacking libpam-pwquality:amd64 (1.4.5-5) ...
+Setting up libpwquality-common (1.4.5-5) ...
+Setting up wamerican (2020.12.07-4) ...
+Setting up libcrack2:amd64 (2.9.6-5.2+b1) ...
+Setting up cracklib-runtime (2.9.6-5.2+b1) ...
+Setting up libpwquality1:amd64 (1.4.5-5) ...
+Setting up libpam-pwquality:amd64 (1.4.5-5) ...
+Processing triggers for libc-bin (2.41-12+deb13u6) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 36/426: 'xccdf_org.ssgproject.content_rule_package_pam_runtime_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+libpam-runtime is already the newest version (1.7.0-5).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 37/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_unix_enabled'
+Remediating rule 38/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_enabled'
+Remediating rule 39/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_enforce_root'
+Remediating rule 40/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_remember'
+Remediating rule 41/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_pwhistory_use_authtok'
+Remediating rule 42/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_unix_authtok'
+Remediating rule 43/426: 'xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_deny'
+Remediating rule 44/426: 'xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_enabled'
+Remediating rule 45/426: 'xccdf_org.ssgproject.content_rule_accounts_passwords_pam_faillock_unlock_time'
+Remediating rule 46/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_dcredit'
+Remediating rule 47/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_dictcheck'
+Remediating rule 48/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_difok'
+Remediating rule 49/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_enforce_root'
+Remediating rule 50/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_enforcing'
+Remediating rule 51/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_lcredit'
+Remediating rule 52/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_maxrepeat'
+Remediating rule 53/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_maxsequence'
+Remediating rule 54/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_minclass'
+Remediating rule 55/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_minlen'
+Remediating rule 56/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_ocredit'
+Remediating rule 57/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_pwquality_enabled'
+Remediating rule 58/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_ucredit'
+Remediating rule 59/426: 'xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_logindefs'
+Remediating rule 60/426: 'xccdf_org.ssgproject.content_rule_set_password_hashing_algorithm_systemauth'
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+Remediating rule 61/426: 'xccdf_org.ssgproject.content_rule_account_unique_id'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_account_unique_id' IS MISSING!
+Remediating rule 62/426: 'xccdf_org.ssgproject.content_rule_group_unique_id'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_group_unique_id' IS MISSING!
+Remediating rule 63/426: 'xccdf_org.ssgproject.content_rule_group_unique_name'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_group_unique_name' IS MISSING!
+Remediating rule 64/426: 'xccdf_org.ssgproject.content_rule_account_disable_post_pw_expiration'
+Remediating rule 65/426: 'xccdf_org.ssgproject.content_rule_account_unique_name'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_account_unique_name' IS MISSING!
+Remediating rule 66/426: 'xccdf_org.ssgproject.content_rule_ensure_shadow_group_empty'
+Remediating rule 67/426: 'xccdf_org.ssgproject.content_rule_accounts_maximum_age_login_defs'
+Remediating rule 68/426: 'xccdf_org.ssgproject.content_rule_accounts_password_set_max_life_existing'
+Remediating rule 69/426: 'xccdf_org.ssgproject.content_rule_accounts_password_warn_age_login_defs'
+Remediating rule 70/426: 'xccdf_org.ssgproject.content_rule_accounts_set_post_pw_existing'
+Remediating rule 71/426: 'xccdf_org.ssgproject.content_rule_accounts_password_all_shadowed'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_accounts_password_all_shadowed' IS MISSING!
+Remediating rule 72/426: 'xccdf_org.ssgproject.content_rule_accounts_password_last_change_is_in_past'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_accounts_password_last_change_is_in_past' IS MISSING!
+Remediating rule 73/426: 'xccdf_org.ssgproject.content_rule_accounts_password_pam_unix_no_remember'
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+Remediating rule 74/426: 'xccdf_org.ssgproject.content_rule_gid_passwd_group_same'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_gid_passwd_group_same' IS MISSING!
+Remediating rule 75/426: 'xccdf_org.ssgproject.content_rule_no_empty_passwords_etc_shadow'
+Remediating rule 76/426: 'xccdf_org.ssgproject.content_rule_no_empty_passwords_unix'
+
+pam-auth-update: Local modifications to /etc/pam.d/common-*, not updating.
+pam-auth-update: Run pam-auth-update --force to override.
+
+Remediating rule 77/426: 'xccdf_org.ssgproject.content_rule_no_forward_files'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_forward_files' IS MISSING!
+Remediating rule 78/426: 'xccdf_org.ssgproject.content_rule_no_netrc_files'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_netrc_files' IS MISSING!
+Remediating rule 79/426: 'xccdf_org.ssgproject.content_rule_accounts_no_uid_except_zero'
+Remediating rule 80/426: 'xccdf_org.ssgproject.content_rule_accounts_root_gid_zero'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_accounts_root_gid_zero' IS MISSING!
+Remediating rule 81/426: 'xccdf_org.ssgproject.content_rule_ensure_pam_wheel_group_empty'
+Remediating rule 82/426: 'xccdf_org.ssgproject.content_rule_ensure_root_access_controlled'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_ensure_root_access_controlled' IS MISSING!
+Remediating rule 83/426: 'xccdf_org.ssgproject.content_rule_groups_no_zero_gid_except_root'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_groups_no_zero_gid_except_root' IS MISSING!
+Remediating rule 84/426: 'xccdf_org.ssgproject.content_rule_no_invalid_shell_accounts_unlocked'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_invalid_shell_accounts_unlocked' IS MISSING!
+Remediating rule 85/426: 'xccdf_org.ssgproject.content_rule_no_shelllogin_for_systemaccounts'
+awk: cmd. line:2: warning: escape sequence `\/' treated as plain `/'
+Remediating rule 86/426: 'xccdf_org.ssgproject.content_rule_use_pam_wheel_group_for_su'
+Remediating rule 87/426: 'xccdf_org.ssgproject.content_rule_accounts_tmout'
+Remediating rule 88/426: 'xccdf_org.ssgproject.content_rule_accounts_user_dot_group_ownership'
+Remediating rule 89/426: 'xccdf_org.ssgproject.content_rule_accounts_user_dot_user_ownership'
+Remediating rule 90/426: 'xccdf_org.ssgproject.content_rule_accounts_user_interactive_home_directory_exists'
+Remediating rule 91/426: 'xccdf_org.ssgproject.content_rule_file_groupownership_home_directories'
+Remediating rule 92/426: 'xccdf_org.ssgproject.content_rule_file_ownership_home_directories'
+Remediating rule 93/426: 'xccdf_org.ssgproject.content_rule_file_permission_user_bash_history'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_file_permission_user_bash_history' IS MISSING!
+Remediating rule 94/426: 'xccdf_org.ssgproject.content_rule_file_permission_user_init_files'
+Remediating rule 95/426: 'xccdf_org.ssgproject.content_rule_file_permissions_home_directories'
+Remediating rule 96/426: 'xccdf_org.ssgproject.content_rule_accounts_root_path_dirs_no_write'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_accounts_root_path_dirs_no_write' IS MISSING!
+Remediating rule 97/426: 'xccdf_org.ssgproject.content_rule_no_dirs_unowned_by_root'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_dirs_unowned_by_root' IS MISSING!
+Remediating rule 98/426: 'xccdf_org.ssgproject.content_rule_root_path_all_dirs'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_root_path_all_dirs' IS MISSING!
+Remediating rule 99/426: 'xccdf_org.ssgproject.content_rule_root_path_no_dot'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_root_path_no_dot' IS MISSING!
+Remediating rule 100/426: 'xccdf_org.ssgproject.content_rule_accounts_umask_etc_bashrc'
+Remediating rule 101/426: 'xccdf_org.ssgproject.content_rule_accounts_umask_etc_login_defs'
+Remediating rule 102/426: 'xccdf_org.ssgproject.content_rule_accounts_umask_etc_profile'
+Remediating rule 103/426: 'xccdf_org.ssgproject.content_rule_accounts_umask_root'
+Remediating rule 104/426: 'xccdf_org.ssgproject.content_rule_package_apparmor-utils_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  python3-apparmor python3-libapparmor
+Suggested packages:
+  vim-addon-manager
+The following NEW packages will be installed:
+  apparmor-utils python3-apparmor python3-libapparmor
+0 upgraded, 3 newly installed, 0 to remove and 0 not upgraded.
+Need to get 253 kB of archives.
+After this operation, 1306 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 python3-libapparmor amd64 4.1.0-1 [39.4 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 python3-apparmor all 4.1.0-1 [100 kB]
+Get:4 https://deb.debian.org/debian trixie/main amd64 apparmor-utils all 4.1.0-1 [113 kB]
+Fetched 253 kB in 0s (2009 kB/s)
+Selecting previously unselected package python3-libapparmor.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30209 files and directories currently installed.)
+Preparing to unpack .../python3-libapparmor_4.1.0-1_amd64.deb ...
+Unpacking python3-libapparmor (4.1.0-1) ...
+Selecting previously unselected package python3-apparmor.
+Preparing to unpack .../python3-apparmor_4.1.0-1_all.deb ...
+Unpacking python3-apparmor (4.1.0-1) ...
+Selecting previously unselected package apparmor-utils.
+Preparing to unpack .../apparmor-utils_4.1.0-1_all.deb ...
+Unpacking apparmor-utils (4.1.0-1) ...
+Setting up python3-libapparmor (4.1.0-1) ...
+Setting up python3-apparmor (4.1.0-1) ...
+Setting up apparmor-utils (4.1.0-1) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 105/426: 'xccdf_org.ssgproject.content_rule_package_apparmor_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+apparmor is already the newest version (4.1.0-1).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 106/426: 'xccdf_org.ssgproject.content_rule_grub2_enable_apparmor'
+Generating grub configuration file ...
+Found linux image: /boot/vmlinuz-6.12.122+deb13-cloud-amd64
+Found initrd image: /boot/initrd.img-6.12.122+deb13-cloud-amd64
+Found linux image: /boot/vmlinuz-6.12.121+deb13-cloud-amd64
+Found initrd image: /boot/initrd.img-6.12.121+deb13-cloud-amd64
+Adding boot menu entry for UEFI Firmware Settings ...
+done
+Remediating rule 107/426: 'xccdf_org.ssgproject.content_rule_file_owner_grub2_cfg'
+Remediating rule 108/426: 'xccdf_org.ssgproject.content_rule_file_permissions_grub2_cfg'
+Remediating rule 109/426: 'xccdf_org.ssgproject.content_rule_grub2_password'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_grub2_password' IS MISSING!
+Remediating rule 110/426: 'xccdf_org.ssgproject.content_rule_grub2_uefi_password'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_grub2_uefi_password' IS MISSING!
+Remediating rule 111/426: 'xccdf_org.ssgproject.content_rule_package_rsyslog_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libestr0 libfastjson4 liblognorm5 logrotate
+Suggested packages:
+  rsyslog-doc rsyslog-mysql | rsyslog-pgsql rsyslog-mongodb
+  rsyslog-elasticsearch rsyslog-kafka rsyslog-hiredis rsyslog-snmp
+  rsyslog-kubernetes rsyslog-docker rsyslog-clickhouse rsyslog-openssl
+  | rsyslog-gnutls rsyslog-gssapi rsyslog-relp
+The following NEW packages will be installed:
+  libestr0 libfastjson4 liblognorm5 logrotate rsyslog
+0 upgraded, 5 newly installed, 0 to remove and 0 not upgraded.
+Need to get 925 kB of archives.
+After this operation, 2492 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 logrotate amd64 3.22.0-1 [62.0 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 libestr0 amd64 0.1.11-2 [9048 B]
+Get:4 https://deb.debian.org/debian trixie/main amd64 libfastjson4 amd64 1.2304.0-2 [28.9 kB]
+Get:5 https://deb.debian.org/debian trixie/main amd64 liblognorm5 amd64 2.0.6-5 [66.5 kB]
+Get:6 https://deb.debian.org/debian trixie/main amd64 rsyslog amd64 8.2504.0-1+deb13u2 [758 kB]
+Fetched 925 kB in 0s (5393 kB/s)
+Selecting previously unselected package logrotate.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30344 files and directories currently installed.)
+Preparing to unpack .../logrotate_3.22.0-1_amd64.deb ...
+Unpacking logrotate (3.22.0-1) ...
+Selecting previously unselected package libestr0:amd64.
+Preparing to unpack .../libestr0_0.1.11-2_amd64.deb ...
+Unpacking libestr0:amd64 (0.1.11-2) ...
+Selecting previously unselected package libfastjson4:amd64.
+Preparing to unpack .../libfastjson4_1.2304.0-2_amd64.deb ...
+Unpacking libfastjson4:amd64 (1.2304.0-2) ...
+Selecting previously unselected package liblognorm5:amd64.
+Preparing to unpack .../liblognorm5_2.0.6-5_amd64.deb ...
+Unpacking liblognorm5:amd64 (2.0.6-5) ...
+Selecting previously unselected package rsyslog.
+Preparing to unpack .../rsyslog_8.2504.0-1+deb13u2_amd64.deb ...
+Unpacking rsyslog (8.2504.0-1+deb13u2) ...
+Setting up logrotate (3.22.0-1) ...
+Created symlink '/etc/systemd/system/timers.target.wants/logrotate.timer' -> '/usr/lib/systemd/system/logrotate.timer'.
+logrotate.service is a disabled or a static unit, not starting it.
+Setting up libestr0:amd64 (0.1.11-2) ...
+Setting up libfastjson4:amd64 (1.2304.0-2) ...
+Setting up liblognorm5:amd64 (2.0.6-5) ...
+Setting up rsyslog (8.2504.0-1+deb13u2) ...
+Created symlink '/etc/systemd/system/syslog.service' -> '/usr/lib/systemd/system/rsyslog.service'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/rsyslog.service' -> '/usr/lib/systemd/system/rsyslog.service'.
+Processing triggers for libc-bin (2.41-12+deb13u6) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 112/426: 'xccdf_org.ssgproject.content_rule_service_rsyslog_enabled'
+Remediating rule 113/426: 'xccdf_org.ssgproject.content_rule_rsyslog_filecreatemode'
+Remediating rule 114/426: 'xccdf_org.ssgproject.content_rule_package_systemd-journal-remote_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libmicrohttpd12t64
+The following NEW packages will be installed:
+  libmicrohttpd12t64 systemd-journal-remote
+0 upgraded, 2 newly installed, 0 to remove and 0 not upgraded.
+Need to get 273 kB of archives.
+After this operation, 610 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 libmicrohttpd12t64 amd64 1.0.1-4 [155 kB]
+Get:3 https://deb.debian.org/debian trixie/main amd64 systemd-journal-remote amd64 257.13-1~deb13u1 [118 kB]
+Fetched 273 kB in 0s (1946 kB/s)
+Selecting previously unselected package libmicrohttpd12t64:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30442 files and directories currently installed.)
+Preparing to unpack .../libmicrohttpd12t64_1.0.1-4_amd64.deb ...
+Unpacking libmicrohttpd12t64:amd64 (1.0.1-4) ...
+Selecting previously unselected package systemd-journal-remote.
+Preparing to unpack .../systemd-journal-remote_257.13-1~deb13u1_amd64.deb ...
+Unpacking systemd-journal-remote (257.13-1~deb13u1) ...
+Setting up libmicrohttpd12t64:amd64 (1.0.1-4) ...
+Setting up systemd-journal-remote (257.13-1~deb13u1) ...
+Creating group 'systemd-journal-remote' with GID 985.
+Creating user 'systemd-journal-remote' (systemd Journal Remote) with UID 985 and GID 985.
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u6) ...
+Remediating rule 115/426: 'xccdf_org.ssgproject.content_rule_service_systemd-journal-upload_enabled'
+Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-journal-upload.service' -> '/usr/lib/systemd/system/systemd-journal-upload.service'.
+Remediating rule 116/426: 'xccdf_org.ssgproject.content_rule_service_systemd-journald_enabled'
+The unit files have no installation config (WantedBy=, RequiredBy=, UpheldBy=,
+Also=, or Alias= settings in the [Install] section, and DefaultInstance= for
+template units). This means they are not meant to be enabled or disabled using systemctl.
+ 
+Possible reasons for having these kinds of units are:
+* A unit may be statically enabled by being symlinked from another unit's
+  .wants/, .requires/, or .upholds/ directory.
+* A unit's purpose may be to act as a helper for some other unit which has
+  a requirement dependency on it.
+* A unit may be started when needed via activation (socket, path, timer,
+  D-Bus, udev, scripted systemctl call, ...).
+* In case of template units, the unit is meant to be enabled with some
+  instance name specified.
+Remediating rule 117/426: 'xccdf_org.ssgproject.content_rule_journald_compress'
+Remediating rule 118/426: 'xccdf_org.ssgproject.content_rule_journald_disable_forward_to_syslog'
+Remediating rule 119/426: 'xccdf_org.ssgproject.content_rule_journald_forward_to_syslog'
+Remediating rule 120/426: 'xccdf_org.ssgproject.content_rule_journald_storage'
+Remediating rule 121/426: 'xccdf_org.ssgproject.content_rule_socket_systemd-journal-remote_disabled'
+Created symlink '/etc/systemd/system/systemd-journal-remote.socket' -> '/dev/null'.
+Remediating rule 122/426: 'xccdf_org.ssgproject.content_rule_systemd_journal_upload_server_tls'
+Remediating rule 123/426: 'xccdf_org.ssgproject.content_rule_systemd_journal_upload_url'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_systemd_journal_upload_url' IS MISSING!
+Remediating rule 124/426: 'xccdf_org.ssgproject.content_rule_rsyslog_nolisten'
+Remediating rule 125/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_ra'
+grep: /etc/sysctl.d/*.conf: No such file or directory
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_all_accept_ra.conf: No such file or directory
+Remediating rule 126/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_all_accept_redirects.conf: No such file or directory
+Remediating rule 127/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_accept_source_route'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_all_accept_source_route.conf: No such file or directory
+Remediating rule 128/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_all_forwarding'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_all_forwarding.conf: No such file or directory
+Remediating rule 129/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_ra'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_default_accept_ra.conf: No such file or directory
+Remediating rule 130/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_default_accept_redirects.conf: No such file or directory
+Remediating rule 131/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_accept_source_route'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_default_accept_source_route.conf: No such file or directory
+Remediating rule 132/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv6_conf_default_forwarding'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv6_conf_default_forwarding.conf: No such file or directory
+Remediating rule 133/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_accept_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_accept_redirects.conf: No such file or directory
+Remediating rule 134/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_accept_source_route'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_accept_source_route.conf: No such file or directory
+Remediating rule 135/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_forwarding'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_forwarding.conf: No such file or directory
+Remediating rule 136/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_log_martians'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_log_martians.conf: No such file or directory
+Remediating rule 137/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_rp_filter'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_rp_filter.conf: No such file or directory
+Remediating rule 138/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_secure_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_secure_redirects.conf: No such file or directory
+Remediating rule 139/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_accept_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_accept_redirects.conf: No such file or directory
+Remediating rule 140/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_accept_source_route'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_accept_source_route.conf: No such file or directory
+Remediating rule 141/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_forwarding'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_forwarding.conf: No such file or directory
+Remediating rule 142/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_log_martians'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_log_martians.conf: No such file or directory
+Remediating rule 143/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_rp_filter'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_rp_filter.conf: No such file or directory
+Remediating rule 144/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_secure_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_secure_redirects.conf: No such file or directory
+Remediating rule 145/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_icmp_echo_ignore_broadcasts'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_icmp_echo_ignore_broadcasts.conf: No such file or directory
+Remediating rule 146/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_icmp_ignore_bogus_error_responses'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_icmp_ignore_bogus_error_responses.conf: No such file or directory
+Remediating rule 147/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_tcp_syncookies'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_tcp_syncookies.conf: No such file or directory
+Remediating rule 148/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_send_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_all_send_redirects.conf: No such file or directory
+Remediating rule 149/426: 'xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_default_send_redirects'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/net_ipv4_conf_default_send_redirects.conf: No such file or directory
+Remediating rule 150/426: 'xccdf_org.ssgproject.content_rule_package_ufw_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  ufw
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 169 kB of archives.
+After this operation, 880 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 ufw all 0.36.2-9 [169 kB]
+Preconfiguring packages ...
+Fetched 169 kB in 0s (1643 kB/s)
+Selecting previously unselected package ufw.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30478 files and directories currently installed.)
+Preparing to unpack .../archives/ufw_0.36.2-9_all.deb ...
+Unpacking ufw (0.36.2-9) ...
+Setting up ufw (0.36.2-9) ...
+Creating config file /etc/ufw/before.rules with new version
+Creating config file /etc/ufw/before6.rules with new version
+Creating config file /etc/ufw/after.rules with new version
+Creating config file /etc/ufw/after6.rules with new version
+Created symlink '/etc/systemd/system/multi-user.target.wants/ufw.service' -> '/usr/lib/systemd/system/ufw.service'.
+Processing triggers for rsyslog (8.2504.0-1+deb13u2) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 151/426: 'xccdf_org.ssgproject.content_rule_service_ufw_enabled'
+Synchronizing state of ufw.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable ufw
+Remediating rule 152/426: 'xccdf_org.ssgproject.content_rule_check_ufw_active'
+Synchronizing state of ufw.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable ufw
+Firewall is active and enabled on system startup
+Remediating rule 153/426: 'xccdf_org.ssgproject.content_rule_ufw_default_incoming_rule'
+Default incoming policy changed to 'deny'
+(be sure to update your rules accordingly)
+Remediating rule 154/426: 'xccdf_org.ssgproject.content_rule_ufw_disabled_routed'
+Default routed policy changed to 'deny'
+(be sure to update your rules accordingly)
+Remediating rule 155/426: 'xccdf_org.ssgproject.content_rule_kernel_module_atm_disabled'
+grep: /etc/modprobe.d/atm.conf: No such file or directory
+Remediating rule 156/426: 'xccdf_org.ssgproject.content_rule_kernel_module_can_disabled'
+grep: /etc/modprobe.d/can.conf: No such file or directory
+Remediating rule 157/426: 'xccdf_org.ssgproject.content_rule_kernel_module_dccp_disabled'
+grep: /etc/modprobe.d/dccp.conf: No such file or directory
+Remediating rule 158/426: 'xccdf_org.ssgproject.content_rule_kernel_module_firewire-core_disabled'
+grep: /etc/modprobe.d/firewire-core.conf: No such file or directory
+Remediating rule 159/426: 'xccdf_org.ssgproject.content_rule_kernel_module_rds_disabled'
+grep: /etc/modprobe.d/rds.conf: No such file or directory
+Remediating rule 160/426: 'xccdf_org.ssgproject.content_rule_kernel_module_sctp_disabled'
+grep: /etc/modprobe.d/sctp.conf: No such file or directory
+Remediating rule 161/426: 'xccdf_org.ssgproject.content_rule_kernel_module_tipc_disabled'
+grep: /etc/modprobe.d/tipc.conf: No such file or directory
+Remediating rule 162/426: 'xccdf_org.ssgproject.content_rule_service_bluetooth_disabled'
+Failed to stop bluetooth.service: Unit bluetooth.service not loaded.
+Failed to disable unit: Unit bluetooth.service does not exist
+Unit bluetooth.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/bluetooth.service' -> '/dev/null'.
+Failed to reset failed state of unit bluetooth.service: Unit bluetooth.service not loaded.
+Remediating rule 163/426: 'xccdf_org.ssgproject.content_rule_wireless_disable_interfaces'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+E: Unable to locate package NetworkManager
+Remediating rule 164/426: 'xccdf_org.ssgproject.content_rule_file_permissions_unauthorized_world_writable'
+tmpfs /tmp tmpfs rw,nosuid,nodev,size=495580k,nr_inodes=1048576,inode64 0 0
+Remediating rule 165/426: 'xccdf_org.ssgproject.content_rule_file_permissions_ungroupowned'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_file_permissions_ungroupowned' IS MISSING!
+Remediating rule 166/426: 'xccdf_org.ssgproject.content_rule_no_files_unowned_by_user'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_files_unowned_by_user' IS MISSING!
+Remediating rule 167/426: 'xccdf_org.ssgproject.content_rule_permissions_local_var_log'
+Remediating rule 168/426: 'xccdf_org.ssgproject.content_rule_sysctl_fs_protected_hardlinks'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/fs_protected_hardlinks.conf: No such file or directory
+Remediating rule 169/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_group'
+Remediating rule 170/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_gshadow'
+Remediating rule 171/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_passwd'
+Remediating rule 172/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_backup_etc_shadow'
+Remediating rule 173/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_group'
+Remediating rule 174/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_gshadow'
+Remediating rule 175/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_passwd'
+Remediating rule 176/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_security_opasswd'
+Remediating rule 177/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_security_opasswd_old'
+stat: cannot statx '/etc/security/opasswd.old': No such file or directory
+chgrp: cannot access '/etc/security/opasswd.old': No such file or directory
+Remediating rule 178/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_shadow'
+Remediating rule 179/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_etc_shells'
+Remediating rule 180/426: 'xccdf_org.ssgproject.content_rule_file_owner_backup_etc_group'
+Remediating rule 181/426: 'xccdf_org.ssgproject.content_rule_file_owner_backup_etc_gshadow'
+Remediating rule 182/426: 'xccdf_org.ssgproject.content_rule_file_owner_backup_etc_passwd'
+Remediating rule 183/426: 'xccdf_org.ssgproject.content_rule_file_owner_backup_etc_shadow'
+Remediating rule 184/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_group'
+Remediating rule 185/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_gshadow'
+Remediating rule 186/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_passwd'
+Remediating rule 187/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_security_opasswd'
+Remediating rule 188/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_security_opasswd_old'
+stat: cannot statx '/etc/security/opasswd.old': No such file or directory
+chown: cannot access '/etc/security/opasswd.old': No such file or directory
+Remediating rule 189/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_shadow'
+Remediating rule 190/426: 'xccdf_org.ssgproject.content_rule_file_owner_etc_shells'
+Remediating rule 191/426: 'xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_group'
+Remediating rule 192/426: 'xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_gshadow'
+Remediating rule 193/426: 'xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_passwd'
+Remediating rule 194/426: 'xccdf_org.ssgproject.content_rule_file_permissions_backup_etc_shadow'
+Remediating rule 195/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_group'
+Remediating rule 196/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_gshadow'
+Remediating rule 197/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_passwd'
+Remediating rule 198/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_security_opasswd'
+Remediating rule 199/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_security_opasswd_old'
+chmod: cannot access '/etc/security/opasswd.old': No such file or directory
+Remediating rule 200/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_shadow'
+Remediating rule 201/426: 'xccdf_org.ssgproject.content_rule_file_permissions_etc_shells'
+Remediating rule 202/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_auth'
+Remediating rule 203/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_cloud_init'
+Remediating rule 204/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_journal'
+Remediating rule 205/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_lastlog'
+Remediating rule 206/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_localmessages'
+Remediating rule 207/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_messages'
+stat: cannot statx '/var/log/messages': No such file or directory
+chgrp: cannot access '/var/log/messages': No such file or directory
+Remediating rule 208/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_secure'
+Remediating rule 209/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_syslog'
+Remediating rule 210/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_waagent'
+Remediating rule 211/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_var_log_wbtmp'
+Remediating rule 212/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log' IS MISSING!
+Remediating rule 213/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log_apt'
+Remediating rule 214/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log_gdm'
+find: invalid group name or GID argument to -group: 'gdm'
+Remediating rule 215/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log_gdm3'
+find: invalid group name or GID argument to -group: 'gdm'
+Remediating rule 216/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log_landscape'
+find: invalid group name or GID argument to -group: 'landscape'
+Remediating rule 217/426: 'xccdf_org.ssgproject.content_rule_file_groupownerships_var_log_sssd'
+find: invalid group name or GID argument to -group: 'sssd'
+Remediating rule 218/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_auth'
+Remediating rule 219/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_cloud_init'
+find: invalid user name or UID argument to -user: 'syslog'
+Remediating rule 220/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_journal'
+Remediating rule 221/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_lastlog'
+Remediating rule 222/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_localmessages'
+find: invalid user name or UID argument to -user: 'syslog'
+Remediating rule 223/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_messages'
+stat: cannot statx '/var/log/messages': No such file or directory
+chown: cannot access '/var/log/messages': No such file or directory
+Remediating rule 224/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_secure'
+find: invalid user name or UID argument to -user: 'syslog'
+Remediating rule 225/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_syslog'
+Remediating rule 226/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_waagent'
+find: invalid user name or UID argument to -user: 'syslog'
+Remediating rule 227/426: 'xccdf_org.ssgproject.content_rule_file_owner_var_log_wbtmp'
+Remediating rule 228/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log'
+Remediating rule 229/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log_apt'
+Remediating rule 230/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log_gdm'
+find: '/var/log/gdm/': No such file or directory
+Remediating rule 231/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log_gdm3'
+find: '/var/log/gdm3/': No such file or directory
+Remediating rule 232/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log_landscape'
+find: invalid user name or UID argument to -user: 'landscape'
+Remediating rule 233/426: 'xccdf_org.ssgproject.content_rule_file_ownerships_var_log_sssd'
+find: invalid user name or UID argument to -user: 'sssd'
+Remediating rule 234/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_apt'
+Remediating rule 235/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_auth'
+Remediating rule 236/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_cloud-init'
+Remediating rule 237/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_gdm'
+find: '/var/log/gdm/': No such file or directory
+Remediating rule 238/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_gdm3'
+find: '/var/log/gdm3/': No such file or directory
+Remediating rule 239/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_lastlog'
+Remediating rule 240/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_localmessages'
+Remediating rule 241/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_messages'
+chmod: cannot access '/var/log/messages': No such file or directory
+Remediating rule 242/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_secure'
+chmod: cannot access '/var/log/secure': No such file or directory
+Remediating rule 243/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_sssd'
+find: '/var/log/sssd/': No such file or directory
+Remediating rule 244/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_syslog'
+Remediating rule 245/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_waagent'
+Remediating rule 246/426: 'xccdf_org.ssgproject.content_rule_file_permissions_var_log_wbtmp'
+Remediating rule 247/426: 'xccdf_org.ssgproject.content_rule_package_autofs_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'autofs' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 248/426: 'xccdf_org.ssgproject.content_rule_service_autofs_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 249/426: 'xccdf_org.ssgproject.content_rule_kernel_module_cramfs_disabled'
+grep: /etc/modprobe.d/cramfs.conf: No such file or directory
+Remediating rule 250/426: 'xccdf_org.ssgproject.content_rule_kernel_module_freevxfs_disabled'
+grep: /etc/modprobe.d/freevxfs.conf: No such file or directory
+Remediating rule 251/426: 'xccdf_org.ssgproject.content_rule_kernel_module_hfs_disabled'
+grep: /etc/modprobe.d/hfs.conf: No such file or directory
+Remediating rule 252/426: 'xccdf_org.ssgproject.content_rule_kernel_module_hfsplus_disabled'
+grep: /etc/modprobe.d/hfsplus.conf: No such file or directory
+Remediating rule 253/426: 'xccdf_org.ssgproject.content_rule_kernel_module_jffs2_disabled'
+grep: /etc/modprobe.d/jffs2.conf: No such file or directory
+Remediating rule 254/426: 'xccdf_org.ssgproject.content_rule_kernel_module_usb-storage_disabled'
+grep: /etc/modprobe.d/usb-storage.conf: No such file or directory
+Remediating rule 255/426: 'xccdf_org.ssgproject.content_rule_mount_option_dev_shm_nodev'
+fix.sh: line 8384: rpm: command not found
+Remediating rule 256/426: 'xccdf_org.ssgproject.content_rule_mount_option_dev_shm_noexec'
+fix.sh: line 8433: rpm: command not found
+Remediating rule 257/426: 'xccdf_org.ssgproject.content_rule_mount_option_dev_shm_nosuid'
+fix.sh: line 8482: rpm: command not found
+Remediating rule 258/426: 'xccdf_org.ssgproject.content_rule_mount_option_home_nodev'
+fix.sh: line 8531: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 259/426: 'xccdf_org.ssgproject.content_rule_mount_option_home_nosuid'
+fix.sh: line 8589: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 260/426: 'xccdf_org.ssgproject.content_rule_mount_option_tmp_nodev'
+fix.sh: line 8647: rpm: command not found
+The mount point '/tmp' is not even in /etc/fstab, so we can't set up mount options
+Not remediating, because there is no record of /tmp in /etc/fstab
+Remediating rule 261/426: 'xccdf_org.ssgproject.content_rule_mount_option_tmp_noexec'
+fix.sh: line 8705: rpm: command not found
+Remediating rule 262/426: 'xccdf_org.ssgproject.content_rule_mount_option_tmp_nosuid'
+fix.sh: line 8753: rpm: command not found
+The mount point '/tmp' is not even in /etc/fstab, so we can't set up mount options
+Not remediating, because there is no record of /tmp in /etc/fstab
+Remediating rule 263/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_nodev'
+fix.sh: line 8811: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 264/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_noexec'
+fix.sh: line 8869: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 265/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_audit_nosuid'
+fix.sh: line 8927: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 266/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_nodev'
+fix.sh: line 8985: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 267/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_noexec'
+fix.sh: line 9043: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 268/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_log_nosuid'
+fix.sh: line 9101: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 269/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_nodev'
+fix.sh: line 9159: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 270/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_nosuid'
+fix.sh: line 9217: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 271/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_tmp_nodev'
+fix.sh: line 9275: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 272/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_tmp_noexec'
+fix.sh: line 9333: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 273/426: 'xccdf_org.ssgproject.content_rule_mount_option_var_tmp_nosuid'
+fix.sh: line 9391: rpm: command not found
+Remediation is not applicable, nothing was done
+Remediating rule 274/426: 'xccdf_org.ssgproject.content_rule_sysctl_kernel_apparmor_restrict_unprivileged_unconfined'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/kernel_apparmor_restrict_unprivileged_unconfined.conf: No such file or directory
+Remediating rule 275/426: 'xccdf_org.ssgproject.content_rule_sysctl_kernel_dmesg_restrict'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/kernel_dmesg_restrict.conf: No such file or directory
+Remediating rule 276/426: 'xccdf_org.ssgproject.content_rule_sysctl_kernel_yama_ptrace_scope'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/kernel_yama_ptrace_scope.conf: No such file or directory
+Remediating rule 277/426: 'xccdf_org.ssgproject.content_rule_sysctl_reapply_after_network'
+Created symlink '/etc/systemd/system/multi-user.target.wants/sysctl-reapply-network.service' -> '/etc/systemd/system/sysctl-reapply-network.service'.
+Remediating rule 278/426: 'xccdf_org.ssgproject.content_rule_coredump_disable_backtraces'
+Remediating rule 279/426: 'xccdf_org.ssgproject.content_rule_coredump_disable_storage'
+Remediating rule 280/426: 'xccdf_org.ssgproject.content_rule_disable_users_coredumps'
+Remediating rule 281/426: 'xccdf_org.ssgproject.content_rule_sysctl_fs_suid_dumpable'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/fs_suid_dumpable.conf: No such file or directory
+Remediating rule 282/426: 'xccdf_org.ssgproject.content_rule_sysctl_kernel_kptr_restrict'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/kernel_kptr_restrict.conf: No such file or directory
+Remediating rule 283/426: 'xccdf_org.ssgproject.content_rule_sysctl_kernel_randomize_va_space'
+grep: /run/sysctl.d/*.conf: No such file or directory
+grep: /usr/local/lib/sysctl.d/*.conf: No such file or directory
+grep: /etc/sysctl.d/kernel_randomize_va_space.conf: No such file or directory
+Remediating rule 284/426: 'xccdf_org.ssgproject.content_rule_service_apport_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 285/426: 'xccdf_org.ssgproject.content_rule_directory_groupowner_apt_auth_conf_d'
+Remediating rule 286/426: 'xccdf_org.ssgproject.content_rule_directory_groupowner_apt_sources_list_d'
+Remediating rule 287/426: 'xccdf_org.ssgproject.content_rule_directory_groupowner_apt_trusted_gpg_d'
+Remediating rule 288/426: 'xccdf_org.ssgproject.content_rule_directory_groupowner_usr_share_keyrings'
+Remediating rule 289/426: 'xccdf_org.ssgproject.content_rule_directory_owner_apt_auth_conf_d'
+Remediating rule 290/426: 'xccdf_org.ssgproject.content_rule_directory_owner_apt_sources_list_d'
+Remediating rule 291/426: 'xccdf_org.ssgproject.content_rule_directory_owner_apt_trusted_gpg_d'
+Remediating rule 292/426: 'xccdf_org.ssgproject.content_rule_directory_owner_usr_share_keyrings'
+Remediating rule 293/426: 'xccdf_org.ssgproject.content_rule_directory_permissions_apt_auth_conf_d'
+Remediating rule 294/426: 'xccdf_org.ssgproject.content_rule_directory_permissions_apt_sources_list_d'
+Remediating rule 295/426: 'xccdf_org.ssgproject.content_rule_directory_permissions_apt_trusted_gpg_d'
+Remediating rule 296/426: 'xccdf_org.ssgproject.content_rule_directory_permissions_usr_share_keyrings'
+Remediating rule 297/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_apt_auth_conf_d'
+Remediating rule 298/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_apt_gpg_keys'
+Remediating rule 299/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_apt_sources_list_d'
+Remediating rule 300/426: 'xccdf_org.ssgproject.content_rule_file_owner_apt_auth_conf_d'
+Remediating rule 301/426: 'xccdf_org.ssgproject.content_rule_file_owner_apt_gpg_keys'
+Remediating rule 302/426: 'xccdf_org.ssgproject.content_rule_file_owner_apt_sources_list_d'
+Remediating rule 303/426: 'xccdf_org.ssgproject.content_rule_file_permissions_apt_auth_conf_d'
+Remediating rule 304/426: 'xccdf_org.ssgproject.content_rule_file_permissions_apt_gpg_keys'
+Remediating rule 305/426: 'xccdf_org.ssgproject.content_rule_file_permissions_apt_sources_list_d'
+Remediating rule 306/426: 'xccdf_org.ssgproject.content_rule_package_avahi_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'avahi-daemon' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 307/426: 'xccdf_org.ssgproject.content_rule_service_avahi-daemon_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 308/426: 'xccdf_org.ssgproject.content_rule_package_cron_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+cron is already the newest version (3.0pl1-197).
+cron set to manually installed.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 309/426: 'xccdf_org.ssgproject.content_rule_service_cron_enabled'
+Synchronizing state of cron.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable cron
+Remediating rule 310/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_d'
+Remediating rule 311/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_daily'
+Remediating rule 312/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_hourly'
+Remediating rule 313/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_monthly'
+Remediating rule 314/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_weekly'
+Remediating rule 315/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_yearly'
+Remediating rule 316/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_crontab'
+Remediating rule 317/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_d'
+Remediating rule 318/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_daily'
+Remediating rule 319/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_hourly'
+Remediating rule 320/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_monthly'
+Remediating rule 321/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_weekly'
+Remediating rule 322/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_yearly'
+Remediating rule 323/426: 'xccdf_org.ssgproject.content_rule_file_owner_crontab'
+Remediating rule 324/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_d'
+Remediating rule 325/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_daily'
+Remediating rule 326/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_hourly'
+Remediating rule 327/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_monthly'
+Remediating rule 328/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_weekly'
+Remediating rule 329/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_yearly'
+Remediating rule 330/426: 'xccdf_org.ssgproject.content_rule_file_permissions_crontab'
+Remediating rule 331/426: 'xccdf_org.ssgproject.content_rule_file_at_allow_exists'
+Remediating rule 332/426: 'xccdf_org.ssgproject.content_rule_file_cron_allow_exists'
+Remediating rule 333/426: 'xccdf_org.ssgproject.content_rule_file_cron_deny_not_exist'
+Remediating rule 334/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_at_allow'
+Remediating rule 335/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_at_deny'
+stat: cannot statx '/etc/at.deny': No such file or directory
+chgrp: cannot access '/etc/at.deny': No such file or directory
+Remediating rule 336/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_cron_allow'
+Remediating rule 337/426: 'xccdf_org.ssgproject.content_rule_file_owner_at_allow'
+Remediating rule 338/426: 'xccdf_org.ssgproject.content_rule_file_owner_at_deny'
+stat: cannot statx '/etc/at.deny': No such file or directory
+chown: cannot access '/etc/at.deny': No such file or directory
+Remediating rule 339/426: 'xccdf_org.ssgproject.content_rule_file_owner_cron_allow'
+Remediating rule 340/426: 'xccdf_org.ssgproject.content_rule_file_permissions_at_allow'
+Remediating rule 341/426: 'xccdf_org.ssgproject.content_rule_file_permissions_at_deny'
+chmod: cannot access '/etc/at.deny': No such file or directory
+Remediating rule 342/426: 'xccdf_org.ssgproject.content_rule_file_permissions_cron_allow'
+Remediating rule 343/426: 'xccdf_org.ssgproject.content_rule_package_inetutils-telnetd_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'inetutils-telnetd' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 344/426: 'xccdf_org.ssgproject.content_rule_package_nis_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'nis' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 345/426: 'xccdf_org.ssgproject.content_rule_package_telnetd_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'telnetd' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 346/426: 'xccdf_org.ssgproject.content_rule_package_kea_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'kea' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 347/426: 'xccdf_org.ssgproject.content_rule_service_kea_dhcp4_server_disabled'
+Failed to stop kea-dhcp4-server.service: Unit kea-dhcp4-server.service not loaded.
+Failed to disable unit: Unit kea-dhcp4-server.service does not exist
+Unit kea-dhcp4-server.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/kea-dhcp4-server.service' -> '/dev/null'.
+Failed to reset failed state of unit kea-dhcp4-server.service: Unit kea-dhcp4-server.service not loaded.
+Remediating rule 348/426: 'xccdf_org.ssgproject.content_rule_service_kea_dhcp6_server_disabled'
+Failed to stop kea-dhcp6-server.service: Unit kea-dhcp6-server.service not loaded.
+Failed to disable unit: Unit kea-dhcp6-server.service does not exist
+Unit kea-dhcp6-server.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/kea-dhcp6-server.service' -> '/dev/null'.
+Failed to reset failed state of unit kea-dhcp6-server.service: Unit kea-dhcp6-server.service not loaded.
+Remediating rule 349/426: 'xccdf_org.ssgproject.content_rule_service_kea_dhcp_ddns_server_disabled'
+Failed to stop kea-dhcp-ddns-server.service: Unit kea-dhcp-ddns-server.service not loaded.
+Failed to disable unit: Unit kea-dhcp-ddns-server.service does not exist
+Unit kea-dhcp-ddns-server.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/kea-dhcp-ddns-server.service' -> '/dev/null'.
+Failed to reset failed state of unit kea-dhcp-ddns-server.service: Unit kea-dhcp-ddns-server.service not loaded.
+Remediating rule 350/426: 'xccdf_org.ssgproject.content_rule_package_dnsmasq_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'dnsmasq' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 351/426: 'xccdf_org.ssgproject.content_rule_service_dnsmasq_disabled'
+Failed to stop dnsmasq.service: Unit dnsmasq.service not loaded.
+Failed to disable unit: Unit dnsmasq.service does not exist
+Unit dnsmasq.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/dnsmasq.service' -> '/dev/null'.
+Failed to reset failed state of unit dnsmasq.service: Unit dnsmasq.service not loaded.
+Remediating rule 352/426: 'xccdf_org.ssgproject.content_rule_package_bind_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'bind9' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 353/426: 'xccdf_org.ssgproject.content_rule_service_named_disabled'
+Failed to stop named.service: Unit named.service not loaded.
+Failed to disable unit: Unit named.service does not exist
+Unit named.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/named.service' -> '/dev/null'.
+Failed to reset failed state of unit named.service: Unit named.service not loaded.
+Remediating rule 354/426: 'xccdf_org.ssgproject.content_rule_package_ftp_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'ftp' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 355/426: 'xccdf_org.ssgproject.content_rule_package_tnftp_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'tnftp' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 356/426: 'xccdf_org.ssgproject.content_rule_package_vsftpd_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'vsftpd' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 357/426: 'xccdf_org.ssgproject.content_rule_service_vsftpd_disabled'
+Failed to stop vsftpd.service: Unit vsftpd.service not loaded.
+Failed to disable unit: Unit vsftpd.service does not exist
+Unit vsftpd.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/vsftpd.service' -> '/dev/null'.
+Failed to reset failed state of unit vsftpd.service: Unit vsftpd.service not loaded.
+Remediating rule 358/426: 'xccdf_org.ssgproject.content_rule_package_httpd_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'apache2' is not installed, so not removed
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 359/426: 'xccdf_org.ssgproject.content_rule_service_httpd_disabled'
+Failed to stop apache2.service: Unit apache2.service not loaded.
+Failed to disable unit: Unit apache2.service does not exist
+Unit apache2.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/apache2.service' -> '/dev/null'.
+Failed to reset failed state of unit apache2.service: Unit apache2.service not loaded.
+Remediating rule 360/426: 'xccdf_org.ssgproject.content_rule_package_nginx_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+The following packages will be REMOVED:
+  nginx
+0 upgraded, 0 newly installed, 1 to remove and 0 not upgraded.
+After this operation, 1593 kB disk space will be freed.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30590 files and directories currently installed.)
+Removing nginx (1.26.3-3+deb13u12) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 361/426: 'xccdf_org.ssgproject.content_rule_service_nginx_disabled'
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable nginx
+Removed '/etc/systemd/system/multi-user.target.wants/nginx.service'.
+Created symlink '/etc/systemd/system/nginx.service' -> '/dev/null'.
+Failed to reset failed state of unit nginx.service: Unit nginx.service not loaded.
+Remediating rule 362/426: 'xccdf_org.ssgproject.content_rule_package_dovecot_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'dovecot-core' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 363/426: 'xccdf_org.ssgproject.content_rule_service_dovecot_disabled'
+Failed to stop dovecot.service: Unit dovecot.service not loaded.
+Failed to disable unit: Unit dovecot.service does not exist
+Unit dovecot.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/dovecot.service' -> '/dev/null'.
+Failed to reset failed state of unit dovecot.service: Unit dovecot.service not loaded.
+Remediating rule 364/426: 'xccdf_org.ssgproject.content_rule_package_openldap-clients_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'ldap-utils' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 365/426: 'xccdf_org.ssgproject.content_rule_package_openldap-servers_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'slapd' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 366/426: 'xccdf_org.ssgproject.content_rule_service_slapd_disabled'
+Failed to stop slapd.service: Unit slapd.service not loaded.
+Failed to disable unit: Unit slapd.service does not exist
+Unit slapd.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/slapd.service' -> '/dev/null'.
+Failed to reset failed state of unit slapd.service: Unit slapd.service not loaded.
+Remediating rule 367/426: 'xccdf_org.ssgproject.content_rule_has_nonlocal_mta'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_has_nonlocal_mta' IS MISSING!
+Remediating rule 368/426: 'xccdf_org.ssgproject.content_rule_postfix_network_listening_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 369/426: 'xccdf_org.ssgproject.content_rule_package_nfs-kernel-server_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'nfs-kernel-server' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 370/426: 'xccdf_org.ssgproject.content_rule_package_rpcbind_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'rpcbind' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 371/426: 'xccdf_org.ssgproject.content_rule_service_rpcbind_disabled'
+Failed to stop rpcbind.service: Unit rpcbind.service not loaded.
+Failed to disable unit: Unit rpcbind.service does not exist
+Unit rpcbind.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/rpcbind.service' -> '/dev/null'.
+Failed to reset failed state of unit rpcbind.service: Unit rpcbind.service not loaded.
+Remediating rule 372/426: 'xccdf_org.ssgproject.content_rule_service_nfs_disabled'
+Failed to stop nfs-server.service: Unit nfs-server.service not loaded.
+Failed to disable unit: Unit nfs-server.service does not exist
+Unit nfs-server.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/nfs-server.service' -> '/dev/null'.
+Failed to reset failed state of unit nfs-server.service: Unit nfs-server.service not loaded.
+Remediating rule 373/426: 'xccdf_org.ssgproject.content_rule_package_chrony_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+Suggested packages:
+  networkd-dispatcher
+The following packages will be REMOVED:
+  systemd-timesyncd
+The following NEW packages will be installed:
+  chrony
+0 upgraded, 1 newly installed, 1 to remove and 0 not upgraded.
+Need to get 310 kB of archives.
+After this operation, 497 kB of additional disk space will be used.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 chrony amd64 4.6.1-3+deb13u2 [310 kB]
+Fetched 310 kB in 0s (2613 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30584 files and directories currently installed.)
+Removing systemd-timesyncd (257.13-1~deb13u1) ...
+Selecting previously unselected package chrony.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30563 files and directories currently installed.)
+Preparing to unpack .../chrony_4.6.1-3+deb13u2_amd64.deb ...
+Unpacking chrony (4.6.1-3+deb13u2) ...
+Setting up chrony (4.6.1-3+deb13u2) ...
+Creating config file /etc/chrony/chrony.conf with new version
+Creating config file /etc/chrony/chrony.keys with new version
+dpkg-statoverride: warning: --update given but /var/log/chrony does not exist
+Created symlink '/etc/systemd/system/chronyd.service' -> '/usr/lib/systemd/system/chrony.service'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/chrony.service' -> '/usr/lib/systemd/system/chrony.service'.
+Processing triggers for dbus (1.16.6-0+deb13u1) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 374/426: 'xccdf_org.ssgproject.content_rule_package_timesyncd_installed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+The following packages will be REMOVED:
+  chrony
+The following NEW packages will be installed:
+  systemd-timesyncd
+0 upgraded, 1 newly installed, 1 to remove and 0 not upgraded.
+Need to get 93.3 kB of archives.
+After this operation, 497 kB disk space will be freed.
+Get:1 file:/etc/apt/mirrors/debian.list Mirrorlist [30 B]
+Get:2 https://deb.debian.org/debian trixie/main amd64 systemd-timesyncd amd64 257.13-1~deb13u1 [93.3 kB]
+Fetched 93.3 kB in 0s (876 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30618 files and directories currently installed.)
+Removing chrony (4.6.1-3+deb13u2) ...
+Selecting previously unselected package systemd-timesyncd.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 30581 files and directories currently installed.)
+Preparing to unpack .../systemd-timesyncd_257.13-1~deb13u1_amd64.deb ...
+Unpacking systemd-timesyncd (257.13-1~deb13u1) ...
+Setting up systemd-timesyncd (257.13-1~deb13u1) ...
+systemd-time-wait-sync.service is a disabled or a static unit not running, not starting it.
+Processing triggers for dbus (1.16.6-0+deb13u1) ...
+Processing triggers for man-db (2.13.1-1) ...
+Remediating rule 375/426: 'xccdf_org.ssgproject.content_rule_service_chronyd_enabled'
+Remediation is not applicable, nothing was done
+Remediating rule 376/426: 'xccdf_org.ssgproject.content_rule_service_timesyncd_enabled'
+Remediating rule 377/426: 'xccdf_org.ssgproject.content_rule_service_chronyd_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 378/426: 'xccdf_org.ssgproject.content_rule_service_timesyncd_disabled'
+Remediating rule 379/426: 'xccdf_org.ssgproject.content_rule_chronyd_configure_pool_and_server'
+Remediation is not applicable, nothing was done
+Remediating rule 380/426: 'xccdf_org.ssgproject.content_rule_chronyd_run_as_chrony_user'
+Remediation is not applicable, nothing was done
+Remediating rule 381/426: 'xccdf_org.ssgproject.content_rule_ntp_single_service_active'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_ntp_single_service_active' IS MISSING!
+Remediating rule 382/426: 'xccdf_org.ssgproject.content_rule_service_timesyncd_configured'
+Remediating rule 383/426: 'xccdf_org.ssgproject.content_rule_package_rsync_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'rsync' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 384/426: 'xccdf_org.ssgproject.content_rule_service_rsyncd_disabled'
+Failed to stop rsync.service: Unit rsync.service not loaded.
+Failed to disable unit: Unit rsync.service does not exist
+Unit rsync.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/rsync.service' -> '/dev/null'.
+Failed to reset failed state of unit rsync.service: Unit rsync.service not loaded.
+Remediating rule 385/426: 'xccdf_org.ssgproject.content_rule_package_xinetd_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'xinetd' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 386/426: 'xccdf_org.ssgproject.content_rule_service_xinetd_disabled'
+Failed to stop xinetd.service: Unit xinetd.service not loaded.
+Failed to disable unit: Unit xinetd.service does not exist
+Unit xinetd.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/xinetd.service' -> '/dev/null'.
+Failed to reset failed state of unit xinetd.service: Unit xinetd.service not loaded.
+Remediating rule 387/426: 'xccdf_org.ssgproject.content_rule_package_ypserv_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'ypserv' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 388/426: 'xccdf_org.ssgproject.content_rule_service_ypserv_disabled'
+Failed to stop ypserv.service: Unit ypserv.service not loaded.
+Failed to disable unit: Unit ypserv.service does not exist
+Unit ypserv.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/ypserv.service' -> '/dev/null'.
+Failed to reset failed state of unit ypserv.service: Unit ypserv.service not loaded.
+Remediating rule 389/426: 'xccdf_org.ssgproject.content_rule_package_rsh_removed'
+Remediating rule 390/426: 'xccdf_org.ssgproject.content_rule_no_rsh_trust_files'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_no_rsh_trust_files' IS MISSING!
+Remediating rule 391/426: 'xccdf_org.ssgproject.content_rule_package_talk_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'talk' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 392/426: 'xccdf_org.ssgproject.content_rule_package_inetutils-telnet_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'inetutils-telnet' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 393/426: 'xccdf_org.ssgproject.content_rule_package_telnet_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'telnet' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 394/426: 'xccdf_org.ssgproject.content_rule_package_tftp-server_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'tftpd-hpa' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 395/426: 'xccdf_org.ssgproject.content_rule_service_tftp_disabled'
+Failed to stop tftpd-hpa.service: Unit tftpd-hpa.service not loaded.
+Failed to disable unit: Unit tftpd-hpa.service does not exist
+Unit tftpd-hpa.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/tftpd-hpa.service' -> '/dev/null'.
+Failed to reset failed state of unit tftpd-hpa.service: Unit tftpd-hpa.service not loaded.
+Remediating rule 396/426: 'xccdf_org.ssgproject.content_rule_package_cups_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'cups' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 397/426: 'xccdf_org.ssgproject.content_rule_service_cups_disabled'
+Failed to stop cups.service: Unit cups.service not loaded.
+Failed to disable unit: Unit cups.service does not exist
+Unit cups.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/cups.service' -> '/dev/null'.
+Failed to reset failed state of unit cups.service: Unit cups.service not loaded.
+Remediating rule 398/426: 'xccdf_org.ssgproject.content_rule_package_squid_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'squid' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 399/426: 'xccdf_org.ssgproject.content_rule_service_squid_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 400/426: 'xccdf_org.ssgproject.content_rule_package_samba_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'samba' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 401/426: 'xccdf_org.ssgproject.content_rule_service_smb_disabled'
+Failed to stop smbd.service: Unit smbd.service not loaded.
+Failed to disable unit: Unit smbd.service does not exist
+Unit smbd.service does not exist, proceeding anyway.
+Created symlink '/etc/systemd/system/smbd.service' -> '/dev/null'.
+Failed to reset failed state of unit smbd.service: Unit smbd.service not loaded.
+Remediating rule 402/426: 'xccdf_org.ssgproject.content_rule_package_net-snmp_removed'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Package 'snmpd' is not installed, so not removed
+The following package was automatically installed and is no longer required:
+  nginx-common
+Use 'apt autoremove' to remove it.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Remediating rule 403/426: 'xccdf_org.ssgproject.content_rule_service_snmpd_disabled'
+Remediation is not applicable, nothing was done
+Remediating rule 404/426: 'xccdf_org.ssgproject.content_rule_file_groupowner_sshd_config'
+Remediating rule 405/426: 'xccdf_org.ssgproject.content_rule_file_owner_sshd_config'
+Remediating rule 406/426: 'xccdf_org.ssgproject.content_rule_file_permissions_sshd_config'
+Remediating rule 407/426: 'xccdf_org.ssgproject.content_rule_file_permissions_sshd_private_key'
+Remediating rule 408/426: 'xccdf_org.ssgproject.content_rule_file_permissions_sshd_pub_key'
+Remediating rule 409/426: 'xccdf_org.ssgproject.content_rule_sshd_set_keepalive'
+Remediating rule 410/426: 'xccdf_org.ssgproject.content_rule_sshd_set_idle_timeout'
+Remediating rule 411/426: 'xccdf_org.ssgproject.content_rule_disable_host_auth'
+Remediating rule 412/426: 'xccdf_org.ssgproject.content_rule_sshd_disable_empty_passwords'
+Remediating rule 413/426: 'xccdf_org.ssgproject.content_rule_sshd_disable_rhosts'
+Remediating rule 414/426: 'xccdf_org.ssgproject.content_rule_sshd_disable_root_login'
+Remediating rule 415/426: 'xccdf_org.ssgproject.content_rule_sshd_do_not_permit_user_env'
+Remediating rule 416/426: 'xccdf_org.ssgproject.content_rule_sshd_enable_pam'
+Remediating rule 417/426: 'xccdf_org.ssgproject.content_rule_sshd_enable_warning_banner_net'
+Remediating rule 418/426: 'xccdf_org.ssgproject.content_rule_sshd_limit_user_access'
+FIX FOR THIS RULE 'xccdf_org.ssgproject.content_rule_sshd_limit_user_access' IS MISSING!
+Remediating rule 419/426: 'xccdf_org.ssgproject.content_rule_sshd_set_login_grace_time'
+Remediating rule 420/426: 'xccdf_org.ssgproject.content_rule_sshd_set_loglevel_info'
+Remediating rule 421/426: 'xccdf_org.ssgproject.content_rule_sshd_set_max_auth_tries'
+Remediating rule 422/426: 'xccdf_org.ssgproject.content_rule_sshd_set_max_sessions'
+Remediating rule 423/426: 'xccdf_org.ssgproject.content_rule_sshd_set_maxstartups'
+Remediating rule 424/426: 'xccdf_org.ssgproject.content_rule_sshd_use_strong_ciphers'
+Remediating rule 425/426: 'xccdf_org.ssgproject.content_rule_sshd_use_strong_kex'
+Remediating rule 426/426: 'xccdf_org.ssgproject.content_rule_sshd_use_strong_macs'
+fix.sh код 0

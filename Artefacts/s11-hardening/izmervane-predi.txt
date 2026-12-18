@@ -1,0 +1,67 @@
+# Преди, 2026-12-18 18:37:24, hard
+
+$ systemctl is-active nginx
+active
+[код 0]
+
+$ curl -sI --max-time 5 localhost | head -1
+HTTP/1.1 200 OK
+[код 0]
+
+$ sshd -T | grep -iE '^(permitrootlogin|maxauthtries) '
+maxauthtries 6
+permitrootlogin yes
+[код 0]
+
+$ ufw status verbose
+bash: line 1: ufw: command not found
+[код 127]
+
+$ sysctl net.ipv4.ip_forward
+net.ipv4.ip_forward = 0
+[код 0]
+
+$ ss -tulpn
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                 
+udp   UNCONN 0      0            0.0.0.0:5355      0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=11))              
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=20))              
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=18))              
+udp   UNCONN 0      0               [::]:5355         [::]:*    users:(("systemd-resolve",pid=310,fd=13))              
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=21))              
+tcp   LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=1999,fd=5),("nginx",pid=1998,fd=5))
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=19))              
+tcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1427,fd=6))                         
+tcp   LISTEN 0      4096         0.0.0.0:5355      0.0.0.0:*    users:(("systemd-resolve",pid=310,fd=12))              
+tcp   LISTEN 0      511             [::]:80           [::]:*    users:(("nginx",pid=1999,fd=6),("nginx",pid=1998,fd=6))
+tcp   LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=1427,fd=7))                         
+tcp   LISTEN 0      4096            [::]:5355         [::]:*    users:(("systemd-resolve",pid=310,fd=14))              
+[код 0]
+
+$ ls -l /var/log/sudo.log
+ls: cannot access '/var/log/sudo.log': No such file or directory
+[код 2]
+
+$ findmnt -no OPTIONS /tmp
+rw,nosuid,nodev,size=495580k,nr_inodes=1048576,inode64
+[код 0]
+
+$ dpkg -l | grep -c '^ii'
+369
+[код 0]
+
+$ grep -vcE 'nologin|false' /etc/passwd
+2
+[код 0]
+
+$ lsmod | wc -l
+40
+[код 0]
+
+$ find / -xdev -type f -perm -4000 | wc -l
+12
+[код 0]
+
+## Слаба нова парола (8 знака) за временен потребител mistest
+$ echo 'mistest:********' | chpasswd
+[код 0]
+

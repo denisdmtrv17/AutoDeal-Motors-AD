@@ -1,0 +1,81 @@
+# След, 2026-12-18 18:53:04, hard
+
+$ systemctl is-active nginx
+inactive
+[код 3]
+
+$ curl -sI --max-time 5 localhost | head -1
+[код 0]
+
+$ sshd -T | grep -iE '^(permitrootlogin|maxauthtries) '
+maxauthtries 4
+permitrootlogin no
+[код 0]
+
+$ ufw status verbose
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+[код 0]
+
+$ sysctl net.ipv4.ip_forward
+net.ipv4.ip_forward = 0
+[код 0]
+
+$ ss -tulpn
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                   
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=20))
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=18))
+udp   UNCONN 0      0            0.0.0.0:5355      0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=11))
+udp   UNCONN 0      0               [::]:5355         [::]:*    users:(("systemd-resolve",pid=337,fd=13))
+tcp   LISTEN 0      4096         0.0.0.0:5355      0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=12))
+tcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1449,fd=6))           
+tcp   LISTEN 0      20         127.0.0.1:25        0.0.0.0:*    users:(("exim4",pid=1700,fd=5))          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=19))
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=337,fd=21))
+tcp   LISTEN 0      4096            [::]:5355         [::]:*    users:(("systemd-resolve",pid=337,fd=14))
+tcp   LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=1449,fd=7))           
+tcp   LISTEN 0      20             [::1]:25           [::]:*    users:(("exim4",pid=1700,fd=6))          
+[код 0]
+
+$ ls -l /var/log/sudo.log
+ls: cannot access '/var/log/sudo.log': No such file or directory
+[код 2]
+
+$ findmnt -no OPTIONS /tmp
+rw,nosuid,nodev,noexec,relatime,size=495580k,nr_inodes=1048576,inode64
+[код 0]
+
+$ dpkg -l | grep -c '^ii'
+405
+[код 0]
+
+$ grep -vcE 'nologin|false' /etc/passwd
+2
+[код 0]
+
+$ lsmod | wc -l
+58
+[код 0]
+
+$ find / -xdev -type f -perm -4000 | wc -l
+13
+[код 0]
+
+## Слаба нова парола (8 знака) за временен потребител mistest
+$ echo 'mistest:********' | chpasswd
+BAD PASSWORD: The password contains less than 1 non-alphanumeric characters
+BAD PASSWORD: The password contains less than 1 non-alphanumeric characters
+BAD PASSWORD: The password contains less than 1 non-alphanumeric characters
+chpasswd: (user mistest) pam_chauthtok() failed, error:
+Have exhausted maximum number of retries for service
+chpasswd: (line 1, user mistest) password not changed
+[код 1]
+
+
+## От лаптопа, 2026-12-18 20:56:02 (часовник на лаптопа), нова SSH сесия през gw
+$ ssh -F ssh_config -o BatchMode=yes hard true
+Connection timed out during banner exchange
+Connection to UNKNOWN port 65535 timed out
+[код 255]
